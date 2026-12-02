@@ -1,0 +1,4 @@
+/* Les phrases des autorisations, en français : les mêmes que dans Info.plist (la langue de développement est le français). */
+"NSCameraUsageDescription" = "Fitra utilise l'appareil photo pour lire le code de liaison affiché sur ton ordinateur, et pour prendre une photo que tu choisis d'envoyer dans la conversation. Rien n'est gardé dans ta photothèque.";
+"NSFaceIDUsageDescription" = "Fitra demande Face ID pour confirmer la suppression de ton compte et pour ouvrir le lien avec ton ordinateur.";
+"NSLocalNetworkUsageDescription" = "Fitra utilise ton réseau local pour joindre directement ton ordinateur quand il est sur le même Wi-Fi que ton iPhone : ton IA te répond plus vite.";

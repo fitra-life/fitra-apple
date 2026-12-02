@@ -1,0 +1,4 @@
+/* The permission prompts, in English (TO BE VALIDATED by the owner). No ar.lproj for v1: it would turn the whole app right to left while its screens stay in French (the owner's decision). */
+"NSCameraUsageDescription" = "Fitra uses the camera to read the pairing code shown on your computer, and to take a photo you choose to send in the conversation. Nothing is kept in your photo library.";
+"NSFaceIDUsageDescription" = "Fitra asks for Face ID to confirm the deletion of your account and to open the link with your computer.";
+"NSLocalNetworkUsageDescription" = "Fitra uses your local network to reach your computer directly when it is on the same Wi-Fi as your iPhone, so your AI answers faster.";

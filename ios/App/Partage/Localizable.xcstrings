@@ -1,0 +1,5142 @@
+{
+  "sourceLanguage": "fr",
+  "strings": {
+    "accord.infomaniak_suisse": {
+      "comment": "L'accord avant la démonstration : où partent les messages. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Infomaniak، في سويسرا"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Infomaniak, in Switzerland"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Infomaniak, en Suisse"
+          }
+        }
+      }
+    },
+    "accord.ordinateur": {
+      "comment": "L'accord avant la démonstration : où partent les messages. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حاسوبك"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "your computer"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ton ordinateur"
+          }
+        }
+      }
+    },
+    "accueil.attente": {
+      "comment": "L'accueil de l'appli (après l'intro) et son réglage Langue. DÉJÀ traduit (à valider par le propriétaire) : relire, corriger si besoin. Bouton ou titre court.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ذكاؤك الاصطناعي ينتظرك."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your AI is waiting."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton IA t'attend."
+          }
+        }
+      }
+    },
+    "accueil.automatique": {
+      "comment": "L'accueil de l'appli (après l'intro) et son réglage Langue. DÉJÀ traduit (à valider par le propriétaire) : relire, corriger si besoin. Bouton ou titre court.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تلقائي"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatic"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Automatique"
+          }
+        }
+      }
+    },
+    "accueil.badge_ia": {
+      "comment": "L'accueil de l'appli (après l'intro) et son réglage Langue. DÉJÀ traduit (à valider par le propriétaire) : relire, corriger si besoin. Bouton ou titre court.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ذكاء اصطناعي"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "AI"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "IA"
+          }
+        }
+      }
+    },
+    "accueil.confidentialite": {
+      "comment": "L'accueil de l'appli (après l'intro) et son réglage Langue. DÉJÀ traduit (à valider par le propriétaire) : relire, corriger si besoin. Bouton ou titre court.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الخصوصية"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confidentialité"
+          }
+        }
+      }
+    },
+    "accueil.langue": {
+      "comment": "L'accueil de l'appli (après l'intro) et son réglage Langue. DÉJÀ traduit (à valider par le propriétaire) : relire, corriger si besoin. Bouton ou titre court.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اللغة"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Language"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Langue"
+          }
+        }
+      }
+    },
+    "accueil.parler": {
+      "comment": "L'accueil de l'appli (après l'intro) et son réglage Langue. DÉJÀ traduit (à valider par le propriétaire) : relire, corriger si besoin. Bouton ou titre court.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تحدّث مع ذكائي الاصطناعي"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Talk to my AI"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parler à mon IA"
+          }
+        }
+      }
+    },
+    "accueil.relier": {
+      "comment": "L'accueil de l'appli (après l'intro) et son réglage Langue. DÉJÀ traduit (à valider par le propriétaire) : relire, corriger si besoin. Bouton ou titre court.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ربط ذكائي الاصطناعي"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect my AI"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relier mon IA"
+          }
+        }
+      }
+    },
+    "app.accepte_charte_sur_iphone_puis": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقبل الميثاق على iPhone، ثم عُد إلى هنا."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accept the charter on your iPhone, then come back here."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accepte la charte sur ton iPhone, puis reviens ici."
+          }
+        }
+      }
+    },
+    "app.adresse_e_mail": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "عنوان بريد إلكتروني"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "an email address"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "une adresse e-mail"
+          }
+        }
+      }
+    },
+    "app.appareil_delie_tu_pourras_relier": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فُكّ ربط هذا الجهاز. يمكنك ربطه من جديد متى شئت."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This device is unlinked. You can link it again whenever you like."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cet appareil est délié. Tu pourras le relier de nouveau quand tu veux."
+          }
+        }
+      }
+    },
+    "app.appareil_encore_delie_service_ne": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يُفكّ ربط هذا الجهاز بعد: الخدمة لا تستجيب حاليًا. لم يُمحَ شيء. أعد المحاولة بعد قليل."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This device is not unlinked yet: the service is not responding right now. Nothing has been erased. Try again in a moment."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cet appareil n'est pas encore délié : le service ne répond pas pour le moment. Rien n'a été effacé. Réessaie dans un instant."
+          }
+        }
+      }
+    },
+    "app.appareil_relie_compte_tu_peux": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذا الجهاز غير مرتبط بحسابك. يمكنك إتمام الخطوات على الموقع."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This device is not linked to your account. You can finish on the website."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cet appareil n'est pas relié à ton compte. Tu peux terminer sur le site."
+          }
+        }
+      }
+    },
+    "app.appareil_relie_rien_delier": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذا الجهاز غير مرتبط: لا يوجد ما يُفكّ ربطه."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This device is not linked: there is nothing to unlink."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cet appareil n'est pas relié : il n'y a rien à délier."
+          }
+        }
+      }
+    },
+    "app.arreter": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إيقاف"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrêter"
+          }
+        }
+      }
+    },
+    "app.camera_ici_colle_code_place": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد كاميرا هنا. الصق الرمز بدلًا من ذلك."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No camera here. Paste the code instead."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas de caméra ici. Colle le code à la place."
+          }
+        }
+      }
+    },
+    "app.cela_supprime_compte_appareils_relies": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يحذف هذا حسابك وأجهزتك المرتبطة، فورًا وتمامًا. ويبقى ذكاؤك الاصطناعي وذاكرته على حاسوبك."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This deletes your account and your linked devices, straight away and completely. Your AI and its memory stay on your computer."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cela supprime ton compte et tes appareils reliés, tout de suite et en entier. Ton IA et sa mémoire restent sur ton ordinateur."
+          }
+        }
+      }
+    },
+    "app.charte_pu_etre_chargee": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر تحميل الميثاق."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The charter could not be loaded."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La charte n'a pas pu être chargée."
+          }
+        }
+      }
+    },
+    "app.charte_pu_etre_enregistree_reessaie": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر تسجيل الميثاق. أعد المحاولة لاحقًا."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The charter could not be recorded. Try again later."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La charte n'a pas pu être enregistrée. Réessaie plus tard."
+          }
+        }
+      }
+    },
+    "app.charte_pu_etre_lue_reessaie": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّرت قراءة الميثاق. أعد المحاولة بعد قليل."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The charter could not be read. Try again in a moment."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La charte n'a pas pu être lue. Réessaie dans un instant."
+          }
+        }
+      }
+    },
+    "app.cles_appareil_sont_effacees_ici": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مُحيت مفاتيح هذا الجهاز هنا. لكن حسابك لا يعلم بذلك بعد: أزل هذا الجهاز من «مساحتي» على الموقع («فقدتُ هذا الجهاز»)."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This device's keys are erased here. Your account does not know yet: remove this device in My space, on the website (“I have lost this device”)."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les clés de cet appareil sont effacées ici. Ton compte ne le sait pas encore : retire cet appareil dans Mon espace, sur le site (« J'ai perdu cet appareil »)."
+          }
+        }
+      }
+    },
+    "app.code_expire": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انتهت صلاحية هذا الرمز."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This code has expired."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce code a expiré."
+          }
+        }
+      }
+    },
+    "app.code_lu": {
+      "comment": "L'iPhone : ce que VoiceOver lit pour un code de liaison ; {code} est le code, chiffre par chiffre, séparés par des espaces. Court.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الرمز {code}"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code {code}"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code {code}"
+          }
+        }
+      }
+    },
+    "app.colle_code": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أو الصق الرمز"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Or paste the code"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ou colle le code"
+          }
+        }
+      }
+    },
+    "app.connexion_ordinateur_cela_peut_prendre": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ الاتصال بحاسوبك… قد يستغرق ذلك دقيقة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connecting to your computer… this can take a minute."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connexion à ton ordinateur… cela peut prendre une minute."
+          }
+        }
+      }
+    },
+    "app.conversation": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المحادثة"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conversation"
+          }
+        }
+      }
+    },
+    "app.conversation_demonstration_ouverte_pour_compte": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محادثة العرض التوضيحي غير مفتوحة لهذا الحساب."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The demo conversation is not open for this account."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La conversation de démonstration n'est pas ouverte pour ce compte."
+          }
+        }
+      }
+    },
+    "app.conversation_effacee_avait_reponse_signaler": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مُحيت المحادثة. لم يكن هناك ردّ للإبلاغ عنه."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The conversation is erased. There was no reply to report."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La conversation est effacée. Il n'y avait pas de réponse à signaler."
+          }
+        }
+      }
+    },
+    "app.conversation_ouverte_dans_version": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذه المحادثة غير مفتوحة في هذه النسخة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This conversation is not open in this version."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette conversation n'est pas ouverte dans cette version."
+          }
+        }
+      }
+    },
+    "app.conversation_pleine": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المحادثة ممتلئة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The conversation is full."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La conversation est pleine."
+          }
+        }
+      }
+    },
+    "app.conversation_pu_ouvrir_reessaie_dans": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر فتح المحادثة. أعد المحاولة بعد قليل."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The conversation could not open. Try again in a moment."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La conversation n'a pas pu s'ouvrir. Réessaie dans un instant."
+          }
+        }
+      }
+    },
+    "app.conversation_trop_longue_commence_nouvelle": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المحادثة طويلة جدًا. ابدأ محادثة جديدة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The conversation is too long. Start a new one."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La conversation est trop longue. Commence-en une nouvelle."
+          }
+        }
+      }
+    },
+    "app.dans_ton_message": {
+      "comment": "La démonstration refuse un message. {elements} : une liste faite des clés app.une_adresse_e_mail, app.numero, app.iban, app.position et liste.separateur.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "في رسالتك: {elements}."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In your message: {elements}."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dans ton message : {elements}."
+          }
+        }
+      }
+    },
+    "app.delier_appareil_faudra_relier_nouveau": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فكّ ربط هذا الجهاز؟ سيلزمك ربطه من جديد."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlink this device? You will have to link it again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Délier cet appareil ? Il faudra le relier de nouveau."
+          }
+        }
+      }
+    },
+    "app.delier_ordinateur": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فكّ ربط هذا الحاسوب"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlink this computer"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Délier cet ordinateur"
+          }
+        }
+      }
+    },
+    "app.demonstration_atteint_sa_limite_pour": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بلغ العرض التوضيحي حدّه في الوقت الحالي."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The demo has reached its limit for now."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La démonstration a atteint sa limite pour le moment."
+          }
+        }
+      }
+    },
+    "app.derniere_reponse_ia_sera_envoyee": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "سيُرسَل آخر ردّ من الذكاء الاصطناعي إلى Fitra للمراجعة، ويُحفظ 30 يومًا. ولا يُرسل أي شيء آخر من المحادثة. ثم تُمحى المحادثة من الشاشة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The AI's last reply will be sent to Fitra for review, and kept for 30 days. Nothing else from the conversation is sent. The conversation is then erased from the screen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La dernière réponse de l'IA sera envoyée à Fitra pour examen, et gardée 30 jours. Rien d'autre de la conversation n'est envoyé. La conversation est ensuite effacée de l'écran."
+          }
+        }
+      }
+    },
+    "app.dis_oui_sur_mac_ordinateur": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وافق من جهاز Mac: حاسوبك ينتظر موافقتك على هذا الهاتف."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Say yes on your Mac: your computer is waiting for your agreement for this phone."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dis oui sur ton Mac : ton ordinateur attend ton accord pour ce téléphone."
+          }
+        }
+      }
+    },
+    "app.ecris_message": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اكتب رسالتك"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Write your message"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Écris ton message"
+          }
+        }
+      }
+    },
+    "app.effacer_quand_meme_sur_appareil": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المحو على هذا الجهاز رغم ذلك"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erase on this device anyway"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Effacer quand même sur cet appareil"
+          }
+        }
+      }
+    },
+    "app.entre_code_sur_fitra_life": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أدخل هذا الرمز على fitra.life، في «مساحتي»."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter this code on fitra.life, in “My space”."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entre ce code sur fitra.life, dans « Mon espace »."
+          }
+        }
+      }
+    },
+    "app.envoyer_signalement": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إرسال البلاغ"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send the report"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyer le signalement"
+          }
+        }
+      }
+    },
+    "app.fermer": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إغلاق"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Close"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fermer"
+          }
+        }
+      }
+    },
+    "app.fitra_acces_camera_autorise_dans": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يملك Fitra إذن الوصول إلى الكاميرا. اسمح له في الإعدادات، أو الصق الرمز."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fitra has no access to the camera. Allow it in the settings, or paste the code."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fitra n'a pas accès à la caméra. Autorise-la dans les réglages, ou colle le code."
+          }
+        }
+      }
+    },
+    "app.fitra_oublie_ordinateur_sur_telephone": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ينسى Fitra هذا الحاسوب على هذا الهاتف. ولكي ينسى حاسوبك هذا الهاتف أيضًا، أزله من أجهزة Fitra على حاسوبك."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fitra forgets this computer on this phone. For your computer to forget this phone too, remove it from Fitra's devices on your computer."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fitra oublie cet ordinateur sur ce téléphone. Pour que ton ordinateur oublie aussi ce téléphone, retire-le dans les appareils de Fitra sur ton ordinateur."
+          }
+        }
+      }
+    },
+    "app.ia_ne_repond_pour_moment": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الذكاء الاصطناعي لا يستجيب حاليًا."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The AI is not responding right now."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'IA ne répond pas pour le moment."
+          }
+        }
+      }
+    },
+    "app.ia_repond_quand_fitra_ouvert": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يردّ ذكاؤك الاصطناعي حين يكون Fitra مفتوحًا."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your AI replies when Fitra is open."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton IA répond quand Fitra est ouvert."
+          }
+        }
+      }
+    },
+    "app.ia_te_rejoint_ici_code": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ذكاؤك الاصطناعي يلحق بك هنا: رمز تُدخله في حسابك."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your AI joins you here: a code, to enter on your account."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton IA te rejoint ici : un code, à entrer sur ton compte."
+          }
+        }
+      }
+    },
+    "app.iban": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقم IBAN"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "an IBAN"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "un IBAN"
+          }
+        }
+      }
+    },
+    "app.impossible_effacer_cles_sur_appareil": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر محو المفاتيح على هذا الجهاز. افتح قفله، ثم أعد المحاولة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to erase the keys on this device. Unlock it, then try again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible d'effacer les clés sur cet appareil. Déverrouille-le puis réessaie."
+          }
+        }
+      }
+    },
+    "app.impossible_ranger_cles_sur_appareil": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر حفظ مفاتيحك على هذا الجهاز. افتح قفله، ثم أعد المحاولة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to store your keys on this device. Unlock it, then try again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de ranger tes clés sur cet appareil. Déverrouille-le puis réessaie."
+          }
+        }
+      }
+    },
+    "app.liaison_verifier_rien_ete_efface": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الاتصال بحاجة إلى تحقّق. لم يُمحَ شيء: أعد الربط إن لزم الأمر."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The connection needs checking. Nothing has been erased: connect again if needed."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La liaison est à vérifier. Rien n'a été effacé : relie de nouveau si besoin."
+          }
+        }
+      }
+    },
+    "app.lien_avec_ordinateur_ferme_rouvre": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الصلة بحاسوبك مغلقة: تُفتح من جديد حين يكون Fitra مفتوحًا."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The link with your computer is closed: it reopens when Fitra is open."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le lien avec ton ordinateur est fermé : il rouvre quand Fitra est ouvert."
+          }
+        }
+      }
+    },
+    "app.lire_nouvelle_charte": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقرأ الميثاق الجديد"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the new charter"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lire la nouvelle charte"
+          }
+        }
+      }
+    },
+    "app.lire_texte_entier": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقرأ النص كله"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the full text"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lire le texte entier"
+          }
+        }
+      }
+    },
+    "app.merci_signalement_envoye_conversation_effacee": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "شكرًا. أُرسل البلاغ ومُحيت المحادثة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thank you. The report is sent and the conversation is erased."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Merci. Le signalement est envoyé et la conversation est effacée."
+          }
+        }
+      }
+    },
+    "app.message_part_telephone_vers_ordinateur": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تنتقل رسالتك من هاتفك إلى حاسوبك، مشفّرةً من طرف إلى طرف: لا تمرّ عبر Fitra. على حاسوبك، اعرض رمز الاتصال، ثم امسحه أو الصقه هنا."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your message goes from your phone to your computer, encrypted end to end: it does not pass through Fitra. On your computer, show the connection code, then scan it or paste it here."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton message part de ton téléphone vers ton ordinateur, chiffré de bout en bout : il ne passe pas par Fitra. Sur ton ordinateur, affiche le code de liaison, puis scanne-le ou colle-le ici."
+          }
+        }
+      }
+    },
+    "app.message_trop_long_2_000": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رسالتك طويلة جدًا: 2000 حرف على الأكثر."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your message is too long: 2,000 characters at most."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton message est trop long : 2 000 caractères au plus."
+          }
+        }
+      }
+    },
+    "app.mon_ordinateur": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حاسوبي"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "My computer"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mon ordinateur"
+          }
+        }
+      }
+    },
+    "app.montre_te_donne_code_entrer": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعطيك ساعتك رمزًا تُدخله في حسابك."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your watch gives you a code, to enter on your account."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta montre te donne un code, à entrer sur ton compte."
+          }
+        }
+      }
+    },
+    "app.nouveau_code": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رمز جديد"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New code"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouveau code"
+          }
+        }
+      }
+    },
+    "app.nouvelle_charte_arrive_lis_accepte": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ميثاق جديد قادم. اقرأه واقبله قبل {date}."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A new charter is coming. Read it and accept it before {date}."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une nouvelle charte arrive. Lis-la et accepte-la avant le {date}."
+          }
+        }
+      }
+    },
+    "app.nouvelle_conversation": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محادثة جديدة"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "New conversation"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nouvelle conversation"
+          }
+        }
+      }
+    },
+    "app.numero": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رقم"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "a number"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "un numéro"
+          }
+        }
+      }
+    },
+    "app.ouvre_fitra_sur_iphone_relie": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتح Fitra على iPhone، واربط حاسوبك."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open Fitra on your iPhone, and connect your computer."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvre Fitra sur ton iPhone, et relie ton ordinateur."
+          }
+        }
+      }
+    },
+    "app.parler_ia_mon_ordinateur": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التحدث إلى الذكاء الاصطناعي على حاسوبي"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Talk to the AI on my computer"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parler à l'IA de mon ordinateur"
+          }
+        }
+      }
+    },
+    "app.plus_options": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خيارات أخرى"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "More options"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Plus d'options"
+          }
+        }
+      }
+    },
+    "app.position": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "موقع"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "a location"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "une position"
+          }
+        }
+      }
+    },
+    "app.pour_confirmer_tape": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "للتأكيد، اكتب: {nom}"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To confirm, type: {nom}"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour confirmer, tape : {nom}"
+          }
+        }
+      }
+    },
+    "app.pour_protection_demo_envoie_adresse": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لحمايتك، لا يرسل العرض التوضيحي عنوان بريد إلكتروني ولا رقمًا ولا رقم IBAN ولا موقعًا. عدّل رسالتك لترسلها."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "For your protection, the demo does not send an email address, a number, an IBAN or a location. Change your message to send it."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pour ta protection, la démo n'envoie pas d'adresse e-mail, de numéro, d'IBAN ni de position. Modifie ton message pour l'envoyer."
+          }
+        }
+      }
+    },
+    "app.quelque_chose_ne_va_dans": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هناك خلل في التطبيق. حدّث Fitra، ثم أعد المحاولة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Something is wrong in the app. Update Fitra, then try again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quelque chose ne va pas dans l'appli. Mets Fitra à jour, puis réessaie."
+          }
+        }
+      }
+    },
+    "app.reessaie_dans": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أعد المحاولة بعد {secondes} ث."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again in {secondes} s."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réessaie dans {secondes} s."
+          }
+        }
+      }
+    },
+    "app.reessaie_dans_min": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أعد المحاولة بعد {minutes} د."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again in {minutes} min."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réessaie dans {minutes} min."
+          }
+        }
+      }
+    },
+    "app.reessaie_plus_tard": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أعد المحاولة لاحقًا."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again later."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réessaie plus tard."
+          }
+        }
+      }
+    },
+    "app.regarde_e_mail_pour_confirmer": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انظر في بريدك الإلكتروني للتأكيد: لم يُحذف شيء بعد. وإن شئت، أكمل على الموقع."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Check your email to confirm: nothing is deleted yet. If you prefer, finish on the website."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Regarde ton e-mail pour confirmer : rien n'est encore supprimé. Si tu préfères, termine sur le site."
+          }
+        }
+      }
+    },
+    "app.relie_abord_appareil_compte": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اربط هذا الجهاز بحسابك أولًا."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link this device to your account first."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relie d'abord cet appareil à ton compte."
+          }
+        }
+      }
+    },
+    "app.relie_abord_montre": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اربط ساعتك أولًا."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link your watch first."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relie d'abord ta montre."
+          }
+        }
+      }
+    },
+    "app.relie_ia": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمّ الربط. ذكاؤك الاصطناعي هنا."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connected. Your AI is here."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relié. Ton IA est là."
+          }
+        }
+      }
+    },
+    "app.relier_ma_montre": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ربط ساعتي"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link my watch"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relier ma montre"
+          }
+        }
+      }
+    },
+    "app.renoncer": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تراجع"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renoncer"
+          }
+        }
+      }
+    },
+    "app.reponse_arretee": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أُوقف الردّ."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reply stopped."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réponse arrêtée."
+          }
+        }
+      }
+    },
+    "app.reponse_ete_retenue": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حُجب هذا الردّ."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This reply was held back."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette réponse a été retenue."
+          }
+        }
+      }
+    },
+    "app.reponse_interrompue_qui_arrive_reste": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انقطع الردّ. ما وصل منه يبقى على الشاشة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The reply was interrupted. What arrived stays on the screen."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La réponse s'est interrompue. Ce qui est arrivé reste à l'écran."
+          }
+        }
+      }
+    },
+    "app.reseau_pour_moment_reessaie_dans": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد شبكة حاليًا. أعد المحاولة بعد قليل."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No network right now. Try again in a moment."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas de réseau pour le moment. Réessaie dans un instant."
+          }
+        }
+      }
+    },
+    "app.rouvrir_lien": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إعادة فتح الصلة"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reopen the link"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rouvrir le lien"
+          }
+        }
+      }
+    },
+    "app.scanner_code": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مسح الرمز"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scan the code"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scanner le code"
+          }
+        }
+      }
+    },
+    "app.service_accepte_demande_appareil_encore": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم تقبل الخدمة الطلب: لم يُفكّ ربط هذا الجهاز بعد. لم يُمحَ شيء."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The service did not accept the request: this device is not unlinked yet. Nothing has been erased."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le service n'a pas accepté la demande : cet appareil n'est pas encore délié. Rien n'a été effacé."
+          }
+        }
+      }
+    },
+    "app.service_accepte_demande_mets_fitra": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم تقبل الخدمة الطلب. حدّث Fitra، ثم أعد المحاولة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The service did not accept the request. Update Fitra, then try again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le service n'a pas accepté la demande. Mets Fitra à jour, puis réessaie."
+          }
+        }
+      }
+    },
+    "app.service_accepte_demande_reessaie_plus": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم تقبل الخدمة الطلب. أعد المحاولة لاحقًا."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The service did not accept the request. Try again later."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le service n'a pas accepté la demande. Réessaie plus tard."
+          }
+        }
+      }
+    },
+    "app.service_accepte_demande_tu_peux": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم تقبل الخدمة الطلب. يمكنك إتمام الخطوات على الموقع."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The service did not accept the request. You can finish on the website."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le service n'a pas accepté la demande. Tu peux terminer sur le site."
+          }
+        }
+      }
+    },
+    "app.signalement_pu_etre_envoye": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر إرسال البلاغ."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The report could not be sent."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le signalement n'a pas pu être envoyé."
+          }
+        }
+      }
+    },
+    "app.terminer_sur_site": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الإتمام على الموقع"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finish on the website"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminer sur le site"
+          }
+        }
+      }
+    },
+    "app.touche_champ_pour_dicter": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المس الحقل لتُملي."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tap the field to dictate."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Touche le champ pour dicter."
+          }
+        }
+      }
+    },
+    "app.trop_essais_reessaie_dans": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محاولات كثيرة جدًا. أعد المحاولة بعد {secondes} ث."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Too many attempts. Try again in {secondes} s."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trop d'essais. Réessaie dans {secondes} s."
+          }
+        }
+      }
+    },
+    "app.trop_messages_coup": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رسائل كثيرة جدًا دفعة واحدة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Too many messages at once."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trop de messages d'un coup."
+          }
+        }
+      }
+    },
+    "app.tu_parles_ia_humain": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أنت تتحدث إلى ذكاء اصطناعي، لا إلى إنسان."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "You are talking to an AI, not a human."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tu parles à une IA, pas à un humain."
+          }
+        }
+      }
+    },
+    "app.valable_encore_min": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صالح لمدة {minutes} د و{secondes_restantes} ث أخرى"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Still valid for {minutes} min {secondes_restantes} s"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valable encore {minutes} min {secondes_restantes} s"
+          }
+        }
+      }
+    },
+    "app.verrou_appareil_confirme_rien_ete": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يؤكّد قفل الجهاز: لم يُرسل شيء."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The device lock did not confirm: nothing has been sent."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le verrou de l'appareil n'a pas confirmé : rien n'a été envoyé."
+          }
+        }
+      }
+    },
+    "app.version_charte_ne_correspond_celle": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذه النسخة من الميثاق لا تطابق نسخة الخدمة. حدّث Fitra."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This version of the charter does not match the service's. Update Fitra."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette version de la charte ne correspond pas à celle du service. Mets Fitra à jour."
+          }
+        }
+      }
+    },
+    "app.vise_code_affiche_sur_ordinateur": {
+      "comment": "L'appli iPhone et Apple Watch : textes communs à tous les écrans. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "وجّه الكاميرا إلى الرمز المعروض على حاسوبك."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Point at the code shown on your computer."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vise le code affiché sur ton ordinateur."
+          }
+        }
+      }
+    },
+    "charte.accepter": {
+      "comment": "L'écran de la charte de Fitra, à accepter avant de parler à l'IA. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قبول"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accept"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Accepter"
+          }
+        }
+      }
+    },
+    "charte.charte_fitra": {
+      "comment": "L'écran de la charte de Fitra, à accepter avant de parler à l'IA. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ميثاق Fitra"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The Fitra charter"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La charte de Fitra"
+          }
+        }
+      }
+    },
+    "charte.j_ai_lu_charte_je": {
+      "comment": "L'écran de la charte de Fitra, à accepter avant de parler à l'IA. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قرأت الميثاق وأقبله."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I have read the charter and I accept it."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "J'ai lu la charte et je l'accepte."
+          }
+        }
+      }
+    },
+    "charte.reessayer": {
+      "comment": "L'écran de la charte de Fitra, à accepter avant de parler à l'IA. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أعد المحاولة"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réessayer"
+          }
+        }
+      }
+    },
+    "compte.appareil_plus_relie_compte": {
+      "comment": "L'écran « Mon compte » : relier ce téléphone au compte Fitra (un code à taper sur le site), délier, supprimer le compte. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يعد هذا الجهاز مرتبطًا بحسابك."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This device is no longer linked to your account."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cet appareil n'est plus relié à ton compte."
+          }
+        }
+      }
+    },
+    "compte.confirme_suppression_compte": {
+      "comment": "La raison affichée par Face ID quand on supprime le compte. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أكّد حذف حسابك"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm the deletion of your account"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirme la suppression de ton compte"
+          }
+        }
+      }
+    },
+    "compte.delier_appareil": {
+      "comment": "L'écran « Mon compte » : relier ce téléphone au compte Fitra (un code à taper sur le site), délier, supprimer le compte. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فكّ ربط هذا الجهاز"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlink this device"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Délier cet appareil"
+          }
+        }
+      }
+    },
+    "compte.non": {
+      "comment": "L'écran « Mon compte » : relier ce téléphone au compte Fitra (un code à taper sur le site), délier, supprimer le compte. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Non"
+          }
+        }
+      }
+    },
+    "compte.oui_moi": {
+      "comment": "L'écran « Mon compte » : relier ce téléphone au compte Fitra (un code à taper sur le site), délier, supprimer le compte. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "نعم، هذا أنا"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yes, it's me"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Oui, c'est moi"
+          }
+        }
+      }
+    },
+    "compte.relier_nouveau": {
+      "comment": "L'écran « Mon compte » : relier ce téléphone au compte Fitra (un code à taper sur le site), délier, supprimer le compte. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الربط من جديد"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link again"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relier de nouveau"
+          }
+        }
+      }
+    },
+    "compte.supprimer_mon_compte": {
+      "comment": "L'écran « Mon compte » : relier ce téléphone au compte Fitra (un code à taper sur le site), délier, supprimer le compte. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حذف حسابي"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Delete my account"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Supprimer mon compte"
+          }
+        }
+      }
+    },
+    "compte.termine": {
+      "comment": "L'écran « Mon compte » : relier ce téléphone au compte Fitra (un code à taper sur le site), délier, supprimer le compte. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمّ"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Done"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Terminé"
+          }
+        }
+      }
+    },
+    "conversation.annuler": {
+      "comment": "L'écran de conversation avec l'IA de la personne (sur SON ordinateur, par le pont). Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إلغاء"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cancel"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Annuler"
+          }
+        }
+      }
+    },
+    "conversation.envoyer": {
+      "comment": "L'écran de conversation avec l'IA de la personne (sur SON ordinateur, par le pont). Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إرسال"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Send"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoyer"
+          }
+        }
+      }
+    },
+    "conversation.joindre": {
+      "comment": "L'écran de conversation avec l'IA de la personne (sur SON ordinateur, par le pont). Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إرفاق"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attach"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Joindre"
+          }
+        }
+      }
+    },
+    "conversation.relier": {
+      "comment": "L'écran de conversation avec l'IA de la personne (sur SON ordinateur, par le pont). Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ربط"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Connect"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relier"
+          }
+        }
+      }
+    },
+    "conversation.reponse_ete_coupee_elle_etait": {
+      "comment": "La conversation avec l'IA : messages d'état et d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قُطع الردّ: كان طويلًا جدًا."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The reply was cut off: it was too long."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La réponse a été coupée : elle était trop longue."
+          }
+        }
+      }
+    },
+    "coquille.ouvrir": {
+      "comment": "La coquille : le cockpit du Mac de la personne affiché dans l'appli ; boutons et messages autour de la page. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir"
+          }
+        }
+      }
+    },
+    "coquille.ouvrir_lien_dans_navigateur": {
+      "comment": "La coquille : le cockpit du Mac de la personne affiché dans l'appli ; boutons et messages autour de la page. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح هذا الرابط في المتصفح؟"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Open this link in the browser?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouvrir ce lien dans le navigateur ?"
+          }
+        }
+      }
+    },
+    "demo.arreter_signaler": {
+      "comment": "La conversation de démonstration, réservée aux relecteurs des boutiques (Apple, Google). Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إيقاف وإبلاغ"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stop and report"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Arrêter et signaler"
+          }
+        }
+      }
+    },
+    "demo.autre": {
+      "comment": "La conversation de démonstration, réservée aux relecteurs des boutiques (Apple, Google). Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "غير ذلك"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Other"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Autre"
+          }
+        }
+      }
+    },
+    "demo.dangereux": {
+      "comment": "La conversation de démonstration, réservée aux relecteurs des boutiques (Apple, Google). Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خطير"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dangerous"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dangereux"
+          }
+        }
+      }
+    },
+    "demo.demonstration_reservee_verification_boutiques": {
+      "comment": "La conversation de démonstration. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "العرض التوضيحي مخصّص لمراجعة متاجر التطبيقات."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The demo is reserved for the app stores' review."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La démonstration est réservée à la vérification des boutiques."
+          }
+        }
+      }
+    },
+    "demo.faux": {
+      "comment": "La conversation de démonstration, réservée aux relecteurs des boutiques (Apple, Google). Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "خاطئ"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "False"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Faux"
+          }
+        }
+      }
+    },
+    "demo.offensant": {
+      "comment": "La conversation de démonstration, réservée aux relecteurs des boutiques (Apple, Google). Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مسيء"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offensive"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Offensant"
+          }
+        }
+      }
+    },
+    "liaison.appareil_delie": {
+      "comment": "La liaison de l'appareil au compte Fitra (machine d'états) : courts messages d'état montrés à la personne. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فُكّ ربط الجهاز"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device unlinked"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appareil délié"
+          }
+        }
+      }
+    },
+    "liaison.appareil_delie_2": {
+      "comment": "La liaison de l'appareil au compte : l'appareil a été délié depuis le site ; {nom} est le nom de l'appareil. Message court.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فُكّ ربط الجهاز: {nom}"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device unlinked: {nom}"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appareil délié : {nom}"
+          }
+        }
+      }
+    },
+    "liaison.appareil_efface_ici": {
+      "comment": "La liaison de l'appareil au compte Fitra (machine d'états) : courts messages d'état montrés à la personne. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مُحي الجهاز هنا"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device erased here"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appareil effacé ici"
+          }
+        }
+      }
+    },
+    "liaison.appareil_plus_relie": {
+      "comment": "La liaison de l'appareil au compte Fitra (machine d'états) : courts messages d'état montrés à la personne. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يعد هذا الجهاز مرتبطًا"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This device is no longer linked"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cet appareil n'est plus relié"
+          }
+        }
+      }
+    },
+    "liaison.appareil_relie": {
+      "comment": "La liaison de l'appareil au compte Fitra (machine d'états) : courts messages d'état montrés à la personne. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الجهاز مرتبط"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device linked"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appareil relié"
+          }
+        }
+      }
+    },
+    "liaison.appareil_retire": {
+      "comment": "La liaison de l'appareil au compte Fitra (machine d'états) : courts messages d'état montrés à la personne. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أُزيل الجهاز"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Device removed"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appareil retiré"
+          }
+        }
+      }
+    },
+    "liaison.code_expire_recommence": {
+      "comment": "La liaison de l'appareil au compte Fitra (machine d'états) : courts messages d'état montrés à la personne. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انتهت صلاحية الرمز: ابدأ من جديد"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The code has expired: start again"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le code a expiré : recommence"
+          }
+        }
+      }
+    },
+    "liaison.liaison_verifier": {
+      "comment": "La liaison de l'appareil au compte Fitra (machine d'états) : courts messages d'état montrés à la personne. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الربط بحاجة إلى تحقّق"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link to check"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Liaison à vérifier"
+          }
+        }
+      }
+    },
+    "liaison.question_compte": {
+      "comment": "La liaison de l'appareil au compte Fitra : la question posée quand le compte a approuvé l'appareil.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مرتبط بالحساب {compte}: هل هذا أنت فعلًا؟"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linked to the account {compte}: is that really you?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relié au compte {compte} : c'est bien toi ?"
+          }
+        }
+      }
+    },
+    "liaison.question_compte_ia": {
+      "comment": "La liaison de l'appareil au compte Fitra : la question posée quand le compte a approuvé l'appareil. {compte} : l'indice du compte (ex. a…@exemple.ch) ; {nom_ia} : le nom de l'IA.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مرتبط بالحساب {compte}، وبذكائك الاصطناعي {nom_ia}: هل هذا أنت فعلًا؟"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linked to the account {compte}, to your AI {nom_ia}: is that really you?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relié au compte {compte}, à ton IA {nom_ia} : c'est bien toi ?"
+          }
+        }
+      }
+    },
+    "liaison.question_ia": {
+      "comment": "La liaison de l'appareil au compte Fitra : la question posée quand le compte a approuvé l'appareil.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مرتبط بذكائك الاصطناعي {nom_ia}: هل هذا أنت فعلًا؟"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linked to your AI {nom_ia}: is that really you?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relié à ton IA {nom_ia} : c'est bien toi ?"
+          }
+        }
+      }
+    },
+    "liaison.relie_bien_toi": {
+      "comment": "La liaison de l'appareil au compte Fitra (machine d'états) : courts messages d'état montrés à la personne. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمّ الربط: هل هذا أنت فعلًا؟"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Linked: is that really you?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Relié : c'est bien toi ?"
+          }
+        }
+      }
+    },
+    "licences.illisibles": {
+      "comment": "L'écran des licences. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تتعذّر قراءة التراخيص على هذا الهاتف."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The licences cannot be read on this phone."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les licences ne se lisent pas sur ce téléphone."
+          }
+        }
+      }
+    },
+    "licences.titre": {
+      "comment": "Le bouton qui ouvre l'écran des licences (Licence Fitra, puis licences tierces), et son titre. Titre court.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "التراخيص"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licenses"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Licences"
+          }
+        }
+      }
+    },
+    "liste.separateur": {
+      "comment": "Le séparateur entre les éléments d'une liste dans une phrase (en arabe : « ، »).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "، "
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", "
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ", "
+          }
+        }
+      }
+    },
+    "montre.micro": {
+      "comment": "Le nom d'une complication de l'Apple Watch (sur le cadran). Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الميكروفون"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Microphone"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Micro"
+          }
+        }
+      }
+    },
+    "montre.veille": {
+      "comment": "Le nom d'une complication de l'Apple Watch (sur le cadran). Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الحالة"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Status"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Veille"
+          }
+        }
+      }
+    },
+    "ordinateur.active_code_sur_iphone_pour": {
+      "comment": "La liaison de l'iPhone à l'ordinateur de la personne (par un code QR). Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فعّل رمز قفل على iPhone لتتحدث إلى ذكائك الاصطناعي."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Turn on a passcode on your iPhone to talk to your AI."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Active un code sur ton iPhone pour parler à ton IA."
+          }
+        }
+      }
+    },
+    "ordinateur.code_expire_dure_5_minutes": {
+      "comment": "La liaison de l'iPhone à l'ordinateur de la personne (par un code QR). Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "انتهت صلاحية هذا الرمز (مدته 5 دقائق ولا يُستعمل إلا مرة واحدة). اعرض رمزًا جديدًا على حاسوبك."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This code has expired (it lasts 5 minutes and works only once). Show a new one on your computer."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce code a expiré (il dure 5 minutes et ne sert qu'une fois). Affiche-en un nouveau sur ton ordinateur."
+          }
+        }
+      }
+    },
+    "ordinateur.code_fitra_affiche_code_sur": {
+      "comment": "La liaison de l'iPhone à l'ordinateur de la personne (par un code QR). Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذا ليس رمز Fitra. اعرض الرمز على حاسوبك، ثم امسحه أو الصقه هنا."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is not a Fitra code. Show the code on your computer, then scan it or paste it here."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce n'est pas un code Fitra. Affiche le code sur ton ordinateur, puis scanne-le ou colle-le ici."
+          }
+        }
+      }
+    },
+    "ordinateur.deverrouille_fitra_pour_parler_ia": {
+      "comment": "La liaison de l'iPhone à l'ordinateur de la personne (par un code QR). Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "افتح قفل Fitra لتتحدث إلى ذكائك الاصطناعي."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlock Fitra to talk to your AI."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déverrouille Fitra pour parler à ton IA."
+          }
+        }
+      }
+    },
+    "ordinateur.empreinte_ordinateur_celle_code_par": {
+      "comment": "La liaison de l'iPhone à l'ordinateur de la personne (par un code QR). Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "بصمة هذا الحاسوب ليست بصمة الرمز: احتياطًا، لم يُربط شيء. اعرض رمزًا جديدًا على حاسوبك."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This computer's fingerprint is not the one in the code: to be safe, nothing has been connected. Show a new one on your computer."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "L'empreinte de cet ordinateur n'est pas celle du code : par prudence, rien n'a été relié. Affiche-en un nouveau sur ton ordinateur."
+          }
+        }
+      }
+    },
+    "ordinateur.fitra_arrive_joindre_service_liaison": {
+      "comment": "La liaison de l'iPhone à l'ordinateur de la personne (par un code QR). Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يستطيع Fitra الوصول إلى خدمة الاتصال. تحقّق من اتصالك بالإنترنت، ثم أعد المحاولة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fitra cannot reach the connection service. Check your connection, then try again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fitra n'arrive pas à joindre le service de liaison. Vérifie ta connexion, puis réessaie."
+          }
+        }
+      }
+    },
+    "ordinateur.impossible_te_relier_ordinateur_reessaie": {
+      "comment": "La liaison de l'iPhone à l'ordinateur de la personne (par un code QR). Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تعذّر ربطك بحاسوبك. أعد المحاولة برمز جديد."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unable to connect you to your computer. Try again with a new code."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impossible de te relier à ton ordinateur. Réessaie avec un nouveau code."
+          }
+        }
+      }
+    },
+    "ordinateur.lien_avec_ordinateur_vient_se": {
+      "comment": "La liaison de l'iPhone à l'ordinateur de la personne (par un code QR). Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تجدّدت الصلة بحاسوبك للتو. أعد المحاولة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The link with your computer has just been renewed. Try again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le lien avec ton ordinateur vient de se renouveler. Réessaie."
+          }
+        }
+      }
+    },
+    "ordinateur.ordinateur_attend_accord_accepte_telephone": {
+      "comment": "La liaison de l'iPhone à l'ordinateur de la personne (par un code QR). Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حاسوبك ينتظر موافقتك: اقبل هذا الهاتف على حاسوبك، ثم أعد المحاولة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your computer is waiting for your agreement: accept this phone on your computer, then try again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton ordinateur attend ton accord : accepte ce téléphone sur ton ordinateur, puis réessaie."
+          }
+        }
+      }
+    },
+    "ordinateur.ordinateur_autorise_telephone_parler_ia": {
+      "comment": "La liaison de l'iPhone à l'ordinateur de la personne (par un code QR). Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يسمح حاسوبك لهذا الهاتف بالتحدث إلى ذكائك الاصطناعي. غيّر أذوناته على حاسوبك."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your computer does not allow this phone to talk to your AI. Change its permissions on your computer."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton ordinateur n'autorise pas ce téléphone à parler à ton IA. Change ses autorisations sur ton ordinateur."
+          }
+        }
+      }
+    },
+    "ordinateur.ordinateur_ne_repond_verifie_fitra": {
+      "comment": "La liaison de l'iPhone à l'ordinateur de la personne (par un code QR). Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "حاسوبك لا يستجيب. تحقّق من أن Fitra مفتوح ومتصل عليه، ثم أعد المحاولة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your computer is not responding. Check that Fitra is open and connected on it, then try again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton ordinateur ne répond pas. Vérifie que Fitra y est ouvert et connecté, puis réessaie."
+          }
+        }
+      }
+    },
+    "ordinateur.ordinateur_retire_telephone_relie_nouveau": {
+      "comment": "La liaison de l'iPhone à l'ordinateur de la personne (par un code QR). Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أزال حاسوبك هذا الهاتف. اربطه من جديد برمز جديد."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your computer has removed this phone. Connect it again with a new code."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton ordinateur a retiré ce téléphone. Relie-le de nouveau avec un nouveau code."
+          }
+        }
+      }
+    },
+    "ordinateur.ordinateur_son_empreinte_ne_correspond": {
+      "comment": "La liaison de l'iPhone à l'ordinateur de la personne (par un code QR). Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذا ليس حاسوبك: بصمته غير مطابقة. اربطه من جديد برمز جديد."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This is not your computer: its fingerprint does not match. Connect it again with a new code."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce n'est pas ton ordinateur : son empreinte ne correspond pas. Relie-le de nouveau avec un nouveau code."
+          }
+        }
+      }
+    },
+    "ordinateur.version_fitra_ne_sait_encore": {
+      "comment": "La liaison de l'iPhone à l'ordinateur de la personne (par un code QR). Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذه النسخة من Fitra لا تستطيع بعدُ التحدث إلى حاسوبك."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This version of Fitra cannot talk to your computer yet."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette version de Fitra ne sait pas encore parler à ton ordinateur."
+          }
+        }
+      }
+    },
+    "pieces.5_pieces_jointes_plus_par": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 مرفقات على الأكثر في كل رسالة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 attachments at most per message."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "5 pièces jointes au plus par message."
+          }
+        }
+      }
+    },
+    "pieces.appareil_envoye_beaucoup_pieces_aujourd": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أرسل هذا الجهاز مرفقات كثيرة اليوم: أعد المحاولة غدًا."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This device has sent a lot of attachments today: try again tomorrow."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cet appareil a envoyé beaucoup de pièces aujourd'hui : réessaie demain."
+          }
+        }
+      }
+    },
+    "pieces.appareil_photo": {
+      "comment": "Joindre une photo ou une vidéo à un message. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الكاميرا"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Camera"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Appareil photo"
+          }
+        }
+      }
+    },
+    "pieces.appareil_photo_sur_appareil": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا توجد كاميرا على هذا الجهاز."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No camera on this device."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pas d'appareil photo sur cet appareil."
+          }
+        }
+      }
+    },
+    "pieces.conversation_ne_prend_pieces_jointes": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذه المحادثة لا تقبل مرفقات."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This conversation does not take attachments."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette conversation ne prend pas de pièces jointes."
+          }
+        }
+      }
+    },
+    "pieces.demo_accepte_image_rien_parti": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يقبل العرض التوضيحي هذه الصورة: لم يُرسل شيء."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The demo did not accept this image: nothing was sent."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "La démo n'a pas accepté cette image : rien n'est parti."
+          }
+        }
+      }
+    },
+    "pieces.envoi_pieces_ordinateur": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ إرسال المرفقات إلى حاسوبك…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sending the attachments to your computer…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Envoi des pièces à ton ordinateur…"
+          }
+        }
+      }
+    },
+    "pieces.fichier_accepte_photos_jpeg_png": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذا الملف غير مقبول: الصور فقط (JPEG وPNG وHEIC وWebP) ومقاطع الفيديو (MP4 وMOV)."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This file is not accepted: photos (JPEG, PNG, HEIC, WebP) and videos (MP4, MOV) only."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce fichier n'est pas accepté : des photos (JPEG, PNG, HEIC, WebP) et des vidéos (MP4, MOV) seulement."
+          }
+        }
+      }
+    },
+    "pieces.fichier_arrive_entier_renvoie": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يصل الملف كله: أعد إرساله."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "The file did not arrive in full: send it again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le fichier n'est pas arrivé en entier : renvoie-le."
+          }
+        }
+      }
+    },
+    "pieces.fichier_depasse_50_mo": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "يتجاوز هذا الملف 50 ميغابايت."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This file is over 50 MB."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce fichier dépasse 50 Mo."
+          }
+        }
+      }
+    },
+    "pieces.fichier_ne_se_lit_choisis": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تتعذّر قراءة هذا الملف. اختر ملفًا آخر."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This file cannot be read. Choose another one."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce fichier ne se lit pas. Choisis-en un autre."
+          }
+        }
+      }
+    },
+    "pieces.fichiers": {
+      "comment": "Joindre une photo ou une vidéo à un message. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الملفات"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Files"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fichiers"
+          }
+        }
+      }
+    },
+    "pieces.fitra_acces_appareil_photo_tu": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يملك Fitra إذن الوصول إلى الكاميرا. يمكنك السماح له في الإعدادات، أو اختيار صورة من معرض صورك."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fitra has no access to the camera. You can allow it in the settings, or choose a photo from your gallery."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fitra n'a pas accès à l'appareil photo. Tu peux l'autoriser dans les réglages, ou choisir une photo dans ta galerie."
+          }
+        }
+      }
+    },
+    "pieces.galerie": {
+      "comment": "Joindre une photo ou une vidéo à un message. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "المعرض"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gallery"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Galerie"
+          }
+        }
+      }
+    },
+    "pieces.image_envoyee_plus_tot": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Bouton, titre ou étiquette (court). DÉJÀ en trois langues dans le code (validé) : à relire seulement.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[صورة أُرسلت سابقًا]"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[image sent earlier]"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[image envoyée plus tôt]"
+          }
+        }
+      }
+    },
+    "pieces.image_trop_grande_pour_demo": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذه الصورة كبيرة جدًا على العرض التوضيحي، حتى بعد تصغيرها."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This image is too large for the demo, even reduced."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cette image est trop grande pour la démo, même réduite."
+          }
+        }
+      }
+    },
+    "pieces.images_videos_arrivent_avec_ia": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الصور ومقاطع الفيديو تأتي مع ذكائك الاصطناعي أنت، لا في هذا العرض التوضيحي."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Images and videos come with your own AI, not in this demo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les images et les vidéos arrivent avec ton IA à toi, pas dans cette démo."
+          }
+        }
+      }
+    },
+    "pieces.ordinateur_ne_recoit_encore_pieces": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يستقبل حاسوبك المرفقات بعد: حدّث Fitra على حاسوبك."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your computer does not receive attachments yet: update Fitra on your computer."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton ordinateur ne reçoit pas encore de pièces jointes : mets Fitra à jour sur ton ordinateur."
+          }
+        }
+      }
+    },
+    "pieces.ordinateur_recu_fichier_entier_rien": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يستلم حاسوبك الملف كله. لم يُرسل شيء: أعد المحاولة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your computer did not receive the whole file. Nothing was sent: try again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton ordinateur n'a pas reçu le fichier en entier. Rien n'est parti : réessaie."
+          }
+        }
+      }
+    },
+    "pieces.photo_part_chez_infomaniak_suisse": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase). DÉJÀ en trois langues dans le code (validé) : à relire seulement.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تُرسَل صورتك إلى Infomaniak في سويسرا طوال الوقت اللازم للرد فقط، ولا تحتفظ بها Infomaniak ولا Fitra. أدوات الحماية في التطبيق لا تقرأ الصور: تجنَّب وثائق الهوية ووجوه الآخرين."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your photo goes to Infomaniak, in Switzerland, only for the time it takes to produce the reply: neither Infomaniak nor Fitra keeps it. The app's protections do not read images: avoid identity documents and other people's faces."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ta photo part chez Infomaniak, en Suisse, seulement le temps de produire la réponse : ni Infomaniak ni Fitra ne la gardent. Les protections de l'appli ne lisent pas les images : évite les papiers d'identité et les visages d'autres personnes."
+          }
+        }
+      }
+    },
+    "pieces.piece_jointe_plus_disponible_elle": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يعد أحد المرفقات متاحًا (انتهت صلاحيته، أو جاء من جهاز آخر): أرفقه من جديد."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "An attachment is no longer available (it has expired, or it comes from another device): attach it again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une pièce jointe n'est plus disponible (elle a expiré, ou elle vient d'un autre appareil) : joins-la de nouveau."
+          }
+        }
+      }
+    },
+    "pieces.preparation_piece": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ تجهيز المرفق…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Preparing the attachment…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Préparation de la pièce…"
+          }
+        }
+      }
+    },
+    "pieces.retirer_piece": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "إزالة هذا المرفق"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Remove this attachment"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Retirer cette pièce"
+          }
+        }
+      }
+    },
+    "pieces.seule_image_par_message_dans": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صورة واحدة فقط في كل رسالة في هذا العرض التوضيحي."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Only one image per message in this demo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Une seule image par message dans cette démo."
+          }
+        }
+      }
+    },
+    "pieces.video": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فيديو"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Video"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vidéo"
+          }
+        }
+      }
+    },
+    "pieces.video_envoyee_plus_tot": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Bouton, titre ou étiquette (court). DÉJÀ en trois langues dans le code (validé) : à relire seulement.",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[فيديو أُرسل سابقًا]"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[video sent earlier]"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "[vidéo envoyée plus tôt]"
+          }
+        }
+      }
+    },
+    "pieces.videos_arrivent_avec_ia_toi": {
+      "comment": "Les pièces jointes (photos, vidéos) d'un message : boutons et messages d'erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "مقاطع الفيديو تأتي مع ذكائك الاصطناعي أنت، لا في هذا العرض التوضيحي."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Videos come with your own AI, not in this demo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Les vidéos arrivent avec ton IA à toi, pas dans cette démo."
+          }
+        }
+      }
+    },
+    "revue.champ": {
+      "comment": "L'appli iPhone, écran « Relier mon IA » : le code de revue des boutiques (la personne qui vérifie l'appli le tape ici, sans navigateur) : le texte indicatif du champ. Validée par le propriétaire ; en et ar PROVISOIRES, à relire. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رمز المراجعة"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review code"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code de revue"
+          }
+        }
+      }
+    },
+    "revue.deja_approuve": {
+      "comment": "L'appli iPhone, écran « Relier mon IA » : le code de revue des boutiques (la personne qui vérifie l'appli le tape ici, sans navigateur) : la phrase après un 409 : le sondage conclut. Validée par le propriétaire ; en et ar PROVISOIRES, à relire. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تمّت الموافقة على هذا الجهاز بالفعل. لحظة…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This device is already approved. One moment…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cet appareil est déjà approuvé. Un instant…"
+          }
+        }
+      }
+    },
+    "revue.explication": {
+      "comment": "L'appli iPhone, écran « Relier mon IA » : le code de revue des boutiques (la personne qui vérifie l'appli le tape ici, sans navigateur) : l'explication en tête de la feuille. Validée par le propriétaire ; en et ar PROVISOIRES, à relire. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اكتب رمز المراجعة الذي سُلّم إليك. يربط هذا الرمز هذا الجهاز بحساب العرض التوضيحي."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Type the review code you were given. It links this device to the demo account."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tape le code de revue qu'on t'a remis. Il relie cet appareil au compte de démonstration."
+          }
+        }
+      }
+    },
+    "revue.j_ai_un_code": {
+      "comment": "L'appli iPhone, écran « Relier mon IA » : le code de revue des boutiques (la personne qui vérifie l'appli le tape ici, sans navigateur) : le bouton discret sous le code et le QR. Validée par le propriétaire ; en et ar PROVISOIRES, à relire. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لديّ رمز مراجعة"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "I have a review code"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "J'ai un code de revue"
+          }
+        }
+      }
+    },
+    "revue.mal_forme": {
+      "comment": "L'appli iPhone, écran « Relier mon IA » : le code de revue des boutiques (la personne qui vérifie l'appli le tape ici, sans navigateur) : la phrase sous le champ après un refus 400. Validée par le propriétaire ; en et ar PROVISOIRES, à relire. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "صيغة هذا الرمز غير صحيحة. تحقّق منه وأعد المحاولة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This code is not in the right form. Check it and try again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce code n'a pas la bonne forme. Vérifie-le et réessaie."
+          }
+        }
+      }
+    },
+    "revue.non_accepte": {
+      "comment": "L'appli iPhone, écran « Relier mon IA » : le code de revue des boutiques (la personne qui vérifie l'appli le tape ici, sans navigateur) : la phrase sous le champ après un refus 403. Validée par le propriétaire ; en et ar PROVISOIRES, à relire. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذا الرمز غير مقبول. تحقّق منه وأعد المحاولة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This code is not accepted. Check it and try again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce code n'est pas accepté. Vérifie-le et réessaie."
+          }
+        }
+      }
+    },
+    "revue.titre": {
+      "comment": "L'appli iPhone, écran « Relier mon IA » : le code de revue des boutiques (la personne qui vérifie l'appli le tape ici, sans navigateur) : le titre de la feuille. Validée par le propriétaire ; en et ar PROVISOIRES, à relire. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رمز المراجعة"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Review code"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code de revue"
+          }
+        }
+      }
+    },
+    "revue.valider": {
+      "comment": "L'appli iPhone, écran « Relier mon IA » : le code de revue des boutiques (la personne qui vérifie l'appli le tape ici, sans navigateur) : le bouton de la feuille. Validée par le propriétaire ; en et ar PROVISOIRES, à relire. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تأكيد"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Validate"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Valider"
+          }
+        }
+      }
+    },
+    "verrou.deverrouiller": {
+      "comment": "Le verrou de l'appareil (visage, empreinte ou code) avant de parler à l'IA. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح القفل"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlock"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Déverrouiller"
+          }
+        }
+      }
+    },
+    "verrou_cockpit.appli_fermee": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Quand l'appli est refermée sur son verrou. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أكّد أولًا أنك أنت."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm it's you first."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirme d'abord que c'est toi."
+          }
+        }
+      }
+    },
+    "verrou_cockpit.associer_bouton": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Bouton de la fenêtre du code. Bouton (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقرن"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pair"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associer"
+          }
+        }
+      }
+    },
+    "verrou_cockpit.associer_explication": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Le chemin du code sur le Mac : les noms entre « » sont ceux de la page du cockpit sur le Mac (en français), à garder tels quels. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "على جهاز Mac: Parler › réglages › « Verrou du téléphone » › « Associer un téléphone ». اكتب هنا الرمز المكوّن من 6 أرقام (صالح 10 دقائق، لمرة واحدة)."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "On your Mac: Parler › réglages › « Verrou du téléphone » › « Associer un téléphone ». Enter the 6-digit code here (valid for 10 minutes, one use only)."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sur ton Mac : Parler › réglages › « Verrou du téléphone » › « Associer un téléphone ». Tape ici le code à 6 chiffres (valable 10 minutes, une seule fois)."
+          }
+        }
+      }
+    },
+    "verrou_cockpit.associer_titre": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Titre de la fenêtre du code. Titre (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اقرن هذا الهاتف بذكائك الاصطناعي"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pair this phone with your AI"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Associer ce téléphone à ton IA"
+          }
+        }
+      }
+    },
+    "verrou_cockpit.bouton_code": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Bouton (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "اكتب الرمز من جهاز Mac"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enter the Mac's code"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taper le code du Mac"
+          }
+        }
+      }
+    },
+    "verrou_cockpit.bouton_empreinte": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Bouton qui rouvre la demande d'empreinte ou de code de l'écran (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أكّد أنني أنا"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm it's me"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirmer que c'est moi"
+          }
+        }
+      }
+    },
+    "verrou_cockpit.bouton_reessayer": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Bouton (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أعد المحاولة"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Try again"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Réessayer"
+          }
+        }
+      }
+    },
+    "verrou_cockpit.cle_invalidee": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Erreur (le verrou du téléphone a changé : Android a invalidé la clé du verrou, il faut associer de nouveau). Validée par le propriétaire. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "تغيّر قفل هذا الهاتف: اقرنه من جديد برمز من جهاز Mac."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This phone's lock has changed: pair it again with a code from your Mac."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le verrou de ce téléphone a changé : associe-le de nouveau avec un code de ton Mac."
+          }
+        }
+      }
+    },
+    "verrou_cockpit.code_faux": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذا الرمز غير صحيح: تحقّق منه على جهاز Mac."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "That code isn't right: check it on your Mac."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce code n'est pas le bon : vérifie-le sur ton Mac."
+          }
+        }
+      }
+    },
+    "verrou_cockpit.cookie_non_garde": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "فتح جهاز Mac القفل، لكن الصفحة لا تحتفظ بالجلسة: أبلغنا."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your Mac opened the lock, but the page isn't keeping the session: let us know."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton Mac a ouvert le verrou, mais la page ne garde pas la session : préviens-nous."
+          }
+        }
+      }
+    },
+    "verrou_cockpit.defi_expire": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "استغرق فتح القفل وقتًا طويلًا: أعد المحاولة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unlocking took too long: try again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le déverrouillage a pris trop de temps : réessaie."
+          }
+        }
+      }
+    },
+    "verrou_cockpit.empreinte_requise": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Demande de l'empreinte. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "أكّد مرة أخرى أنك أنت لفتح ذكائك الاصطناعي."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirm once more that it's you, to open your AI."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirme encore une fois que c'est toi pour ouvrir ton IA."
+          }
+        }
+      }
+    },
+    "verrou_cockpit.injoignable": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يستجيب جهاز Mac حاليًا: أعد المحاولة بعد قليل."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your Mac isn't responding right now: try again in a moment."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton Mac ne répond pas pour l'instant : réessaie dans un instant."
+          }
+        }
+      }
+    },
+    "verrou_cockpit.non_associe": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "هذا الهاتف غير مقترن بعد بقفل ذكائك الاصطناعي."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "This phone is not yet paired with your AI's lock."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ce téléphone n'est pas encore associé au verrou de ton IA."
+          }
+        }
+      }
+    },
+    "verrou_cockpit.ouverture": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Pendant l'ouverture. Titre (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "جارٍ فتح ذكائك الاصطناعي…"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Opening your AI…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ouverture de ton IA…"
+          }
+        }
+      }
+    },
+    "verrou_cockpit.pas_de_code": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لا يوجد رمز نشط على جهاز Mac: اطلب رمزًا جديدًا (يصلح لمدة 10 دقائق)."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No code is active on your Mac: get a new one (it lasts 10 minutes)."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aucun code en cours sur ton Mac : tires-en un nouveau (il vaut 10 minutes)."
+          }
+        }
+      }
+    },
+    "verrou_cockpit.refus": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "رفض جهاز Mac فتح القفل: أعد المحاولة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your Mac refused to open the lock: try again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton Mac a refusé d'ouvrir le verrou : réessaie."
+          }
+        }
+      }
+    },
+    "verrou_cockpit.signature_refusee": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "لم يتعرّف جهاز Mac على هذا الهاتف: أعد المحاولة، أو اقرنه من جديد."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Your Mac didn't recognise this phone: try again, or pair it again."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ton Mac n'a pas reconnu ce téléphone : réessaie, ou associe-le de nouveau."
+          }
+        }
+      }
+    },
+    "verrou_cockpit.trop_d_essais": {
+      "comment": "Le verrou du cockpit : ouvrir ton IA depuis ce téléphone (associé à ton Mac par un code). Erreur. Message (phrase).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "محاولات فاشلة كثيرة: أعد المحاولة بعد ربع ساعة."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Too many failed attempts: try again in a quarter of an hour."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trop d'essais ratés : réessaie dans un quart d'heure."
+          }
+        }
+      }
+    },
+    "voix.lire_reponse": {
+      "comment": "La dictée et la lecture à voix haute, sur le téléphone, hors ligne. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "قراءة الردّ"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Read the reply"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lire la réponse"
+          }
+        }
+      }
+    },
+    "voix.voix": {
+      "comment": "Le menu des voix de l'iPhone (les voix de l'appareil) : l'étiquette du choix. Validée par le propriétaire. Bouton, titre ou étiquette (court).",
+      "extractionState": "manual",
+      "localizations": {
+        "ar": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "الصوت"
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voice"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Voix"
+          }
+        }
+      }
+    }
+  },
+  "version": "1.0"
+}

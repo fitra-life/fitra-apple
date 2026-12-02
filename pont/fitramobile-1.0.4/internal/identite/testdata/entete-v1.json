@@ -1,0 +1,76 @@
+{
+  "_note": "Écrit par TestVecteursEnTete (fitra-connect). Le secret est celui des tests, jamais un vrai.",
+  "cas": [
+    {
+      "entete": "v1.eyJlbXAiOiJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiIiwibm9tIjoidGVsZXBob25lIiwicG9ydGVlcyI6WyJwYXJsZXIiLCJjYXB0ZXVycyJdLCJub2V1ZCI6Im5vZGVrZXk6YWFhYSIsInRzIjoxNzkwMDAwMDAwLCJuIjoiQUFBQUFBQUFBQUFBQUFBQUFBQUFBQSIsInIiOiJlNGRmNTdkMTY4YjRmYjU2In0.aa9360a86caf6397dc143cc7380876438ff52cb41afb5f04033da66daef17e90",
+      "noeud": "nodekey:aaaa",
+      "nom": "telephone",
+      "nonce": "AAAAAAAAAAAAAAAAAAAAAA",
+      "portees": [
+        "parler",
+        "capteurs"
+      ]
+    },
+    {
+      "entete": "v1.eyJlbXAiOiJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiIiwibm9tIjoibW9udHJlIiwicG9ydGVlcyI6WyJtb250cmUiXSwibm9ldWQiOiJub2Rla2V5OmJiYmIiLCJ0cyI6MTc5MDAwMDAwMCwibiI6IkJCQkJCQkJCQkJCQkJCQkJCQkJCQkIiLCJyIjoiZTRkZjU3ZDE2OGI0ZmI1NiJ9.2be7602ed9546bcd2765da9b029a9cd66ed0cab96825f0fee58fd6c6c707a9c5",
+      "noeud": "nodekey:bbbb",
+      "nom": "montre",
+      "nonce": "BBBBBBBBBBBBBBBBBBBBBB",
+      "portees": [
+        "montre"
+      ]
+    },
+    {
+      "entete": "v1.eyJlbXAiOiJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiIiwibm9tIjoic2Fucy1wb3J0ZWUiLCJwb3J0ZWVzIjpudWxsLCJub2V1ZCI6Im5vZGVrZXk6Y2NjYyIsInRzIjoxNzkwMDAwMDAwLCJuIjoiQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQ0NDQyIsInIiOiJlNGRmNTdkMTY4YjRmYjU2In0.761155c889f4ff29573a94d16c53d874fb17c0fc5efa314048a0568e30fc804d",
+      "noeud": "nodekey:cccc",
+      "nom": "sans-portee",
+      "nonce": "CCCCCCCCCCCCCCCCCCCCCC",
+      "portees": null
+    },
+    {
+      "entete": "v1.eyJlbXAiOiJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiIiwibm9tIjoidGVsZXBob25lLWF2YW5jZSIsInBvcnRlZXMiOlsicGFybGVyIiwiYXZhbmNlIl0sIm5vZXVkIjoibm9kZWtleTpkZGRkIiwidHMiOjE3OTAwMDAwMDAsIm4iOiJEREREREREREREREREREREREREREREIiwiciI6ImU0ZGY1N2QxNjhiNGZiNTYifQ.257b3882593a919a4b2d9addd6de83b6cfac90b82709bbe6110c6b32a9007df6",
+      "noeud": "nodekey:dddd",
+      "nom": "telephone-avance",
+      "nonce": "DDDDDDDDDDDDDDDDDDDDDD",
+      "portees": [
+        "parler",
+        "avance"
+      ]
+    },
+    {
+      "entete": "v1.eyJlbXAiOiJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiIiwibm9tIjoidGVsZXBob25lLXByb3ByaWV0YWlyZSIsInBvcnRlZXMiOlsicGFybGVyIiwicHJvcHJpZXRhaXJlIl0sIm5vZXVkIjoibm9kZWtleTplZWVlIiwidHMiOjE3OTAwMDAwMDAsIm4iOiJFRUVFRUVFRUVFRUVFRUVFRUVFRUVFIiwiciI6ImU0ZGY1N2QxNjhiNGZiNTYifQ.5664a46b61b78eb5343f6180029133a79d127f2b0db9d17f86e88239ce7e14a3",
+      "noeud": "nodekey:eeee",
+      "nom": "telephone-proprietaire",
+      "nonce": "EEEEEEEEEEEEEEEEEEEEEE",
+      "portees": [
+        "parler",
+        "proprietaire"
+      ]
+    },
+    {
+      "entete": "v1.eyJlbXAiOiJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiIiwibm9tIjoidGVsZXBob25lLXNpdGUtYW5kcm9pZCIsInBvcnRlZXMiOlsicGFybGVyIl0sIm5vZXVkIjoibm9kZWtleTpmZmZmIiwidHMiOjE3OTAwMDAwMDAsIm4iOiJGRkZGRkZGRkZGRkZGRkZGRkZGRkZBIiwiciI6ImU0ZGY1N2QxNjhiNGZiNTYiLCJ2YXIiOiJzaXRlLWFuZHJvaWQifQ.d8b13d3e9ffb9405bee106756bfe3465a88fc33b1b4b1b1f87661e44bae2886a",
+      "noeud": "nodekey:ffff",
+      "nom": "telephone-site-android",
+      "nonce": "FFFFFFFFFFFFFFFFFFFFFA",
+      "portees": [
+        "parler"
+      ],
+      "variante": "site-android"
+    },
+    {
+      "entete": "v1.eyJlbXAiOiJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiYWJhYmFiIiwibm9tIjoidGVsZXBob25lLW1hZ2FzaW4taW9zIiwicG9ydGVlcyI6WyJwYXJsZXIiLCJwcm9wcmlldGFpcmUiXSwibm9ldWQiOiJub2Rla2V5OmdnZ2ciLCJ0cyI6MTc5MDAwMDAwMCwibiI6IkdHR0dHR0dHR0dHR0dHR0dHR0dHR0EiLCJyIjoiZTRkZjU3ZDE2OGI0ZmI1NiIsInZhciI6Im1hZ2FzaW4taW9zIn0.3476d744812b8a5effb6c79f75da12a709c8f235dd41b546c8fa2ff947b4a839",
+      "noeud": "nodekey:gggg",
+      "nom": "telephone-magasin-ios",
+      "nonce": "GGGGGGGGGGGGGGGGGGGGGA",
+      "portees": [
+        "parler",
+        "proprietaire"
+      ],
+      "variante": "magasin-ios"
+    }
+  ],
+  "emp": "abababababababababababababababababababababababababababababababab",
+  "liste": "e4df57d168b4fb56",
+  "maintenant": 1790000000,
+  "secret_hex": "3031323334353637383961626364656630313233343536373839616263646566"
+}

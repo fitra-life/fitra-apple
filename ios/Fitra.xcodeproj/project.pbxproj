@@ -1,0 +1,1118 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0186A2BE5234F8857EA37CD6 /* EssaiCoquille.swift in Sources */ = {isa = PBXBuildFile; fileRef = A913548ACB02F664571BF1A4 /* EssaiCoquille.swift */; };
+		0449F155305064F79A3C5893 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 94A68379F08F44FCC5812223 /* Localizable.xcstrings */; };
+		050F261A6995D2670643ECC9 /* DeliaisonMontreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 731F8356BA497143360EC0E1 /* DeliaisonMontreView.swift */; };
+		059A0E1A159CB883039E30A3 /* CleEtAccord.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC09AFC70AAAEA4D80AC0814 /* CleEtAccord.swift */; };
+		0D46939FE2EF8C9859422846 /* VerrouCockpitView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A24162F64AF8A8DAD54EDD1A /* VerrouCockpitView.swift */; };
+		0E56EA89794D81D6693F1C58 /* DeliaisonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 303393A1AB3409394839A3D0 /* DeliaisonView.swift */; };
+		15744FF7227506FC118915F7 /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA31F10720FF607E6D092087 /* Services.swift */; };
+		17B2CB172BF81F383D13A792 /* FitraWatchComplications.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = FACB5E028DC51E7FEC0D3056 /* FitraWatchComplications.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		1A81B76FFA0D47420885DF53 /* ConversationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA7A037608C550291B2167C8 /* ConversationView.swift */; };
+		1B60157F4CEAAEE3E97D4A1D /* RequetesEtListes.swift in Sources */ = {isa = PBXBuildFile; fileRef = F3ED0CA2F87A361EF108E51C /* RequetesEtListes.swift */; };
+		1E7C12CF145945C79E29349E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CF728F8ACC334A27635A7668 /* Foundation.framework */; };
+		2ADBC2D98439FBB414DB818B /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8711D294B5AB05952A5E80EF /* Foundation.framework */; };
+		398A3A841C5211748D813783 /* ServiceVoixEnLigne.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69DF3D91DC2F9E5CED3B5658 /* ServiceVoixEnLigne.swift */; };
+		3D88C024916D5A0EDEFA1973 /* CoquilleView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C7044DC71C7281A9C32AC3F /* CoquilleView.swift */; };
+		403DF16CEAE7CD94B808CC30 /* PersonneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9192FA8E117B983A2F8B074 /* PersonneView.swift */; };
+		4A973CD96453B194D39AB01A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 37B71305A04811E9E7BFB4C2 /* Assets.xcassets */; };
+		4EA81FF49716F3FFB7289B19 /* FitraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A34466AF0CBEF0BBA3ABE6A /* FitraApp.swift */; };
+		4F107D4A3BA6A93B5C99CF6F /* PasserelleWatchConnectivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF04D5217350DCE895C8A1C4 /* PasserelleWatchConnectivity.swift */; };
+		51E48028FD9FE5A8F3F14AFF /* IntroView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4D6B6208DA28410D03CE686 /* IntroView.swift */; };
+		52588C6134B6CA4A109F627E /* MenuDesVoixView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8A2204D411018B6D3B62474 /* MenuDesVoixView.swift */; };
+		58F67BA1B652A0A5580D0A57 /* SourcesLicencesBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AE28966E68088C5D9B6D8FF /* SourcesLicencesBundle.swift */; };
+		5CEC65A150CF8A9F0BCCEE13 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 94A68379F08F44FCC5812223 /* Localizable.xcstrings */; };
+		5E7F1AEAF693EF763C4A75F4 /* MenuEtCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F2118643ADC3413C65D0DF3 /* MenuEtCache.swift */; };
+		5FC7332737352CD3FC8AF7BD /* intro-coeur.m4a in Resources */ = {isa = PBXBuildFile; fileRef = F41AABF1D6A495BDAE11460D /* intro-coeur.m4a */; };
+		675AD721BE0C98FBD001D682 /* EssaiCaptures.swift in Sources */ = {isa = PBXBuildFile; fileRef = C6C3FE2B8AF5DA7E90B9896F /* EssaiCaptures.swift */; };
+		6CEAFEDE13FF52CD12824117 /* TextesVoix.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAAB03326DE813313A954EE2 /* TextesVoix.swift */; };
+		6D7D3DB677B1847CE8C58D70 /* ConversationViaIPhoneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D20820E74E44F1FE4CB6D27 /* ConversationViaIPhoneView.swift */; };
+		6DD30CEB44C892585BE65713 /* ArgumentsEssai.swift in Sources */ = {isa = PBXBuildFile; fileRef = 089BABF45CD6549F49EBE201 /* ArgumentsEssai.swift */; };
+		6E6EB5EBD1BAAC01DA62A09D /* JoindreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E071CC301E92624E7B370BEE /* JoindreView.swift */; };
+		72BC2EC176FC5C9B3C63603D /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 1B126AF25BE914786E520270 /* InfoPlist.strings */; };
+		73307EA0F9BC54F86C819647 /* LecteurPcmApple.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E22A544147766AB073F7038 /* LecteurPcmApple.swift */; };
+		7A19A925C7CE189B67E26AC9 /* Textes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 982359B1BA72785A78F2743A /* Textes.swift */; };
+		7AA7DC8B911174B3C9C5F0A3 /* ArgumentsEssai.swift in Sources */ = {isa = PBXBuildFile; fileRef = 089BABF45CD6549F49EBE201 /* ArgumentsEssai.swift */; };
+		7CA6C21AF0A1CA08D5D3A26D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8711D294B5AB05952A5E80EF /* Foundation.framework */; };
+		7FA0B0D0BA3C33BBDC7881B6 /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = EA31F10720FF607E6D092087 /* Services.swift */; };
+		7FEE179CB8F9AB27D5306C6E /* EssaiPieces.swift in Sources */ = {isa = PBXBuildFile; fileRef = 60AF6586A4F5C5AD3AAD02BA /* EssaiPieces.swift */; };
+		81CA4FF1AA4BBD98C942FAE4 /* PasserelleWatchConnectivity.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF04D5217350DCE895C8A1C4 /* PasserelleWatchConnectivity.swift */; };
+		821BC3CA55D259B9D35AC733 /* FitraWatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = DDB74236F1743EACE736D5F7 /* FitraWatchApp.swift */; };
+		82DB675C65F3C6BDBB386D6A /* LecteurQRView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 789FA0C4AFCFD0A1BC56D3FC /* LecteurQRView.swift */; };
+		86AC0EB74BAACCD3E540322C /* licences-tierces-fitramobile-1.0.4.txt in Resources */ = {isa = PBXBuildFile; fileRef = DA8F9EBD8B80919F5C0DE44D /* licences-tierces-fitramobile-1.0.4.txt */; };
+		8B087B1C12B326F4B6757559 /* FitraWatch.app in Embed Watch Content */ = {isa = PBXBuildFile; fileRef = 8725515F480F328EE4DD376E /* FitraWatch.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		8F35F365F0C8130371D2DCC0 /* VoixEnLigneView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D0AE405B70CB6F26941CF7E /* VoixEnLigneView.swift */; };
+		91920CD72EBC0EBE1F297C9E /* BienvenueView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A0921E80A37E43C663F00B0 /* BienvenueView.swift */; };
+		97068AC1A7F6AAE50F0AE081 /* ConversationMontreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 834FE889E817611C0066A2C0 /* ConversationMontreView.swift */; };
+		9CB12776C9A14930B4EFF6FB /* Fournisseurs.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90C12C9BB8EB20C1CBDA32E1 /* Fournisseurs.swift */; };
+		A0A5CC7B3193172F0EFB8D46 /* CleDuVerrouSecureEnclave.swift in Sources */ = {isa = PBXBuildFile; fileRef = F420A4809203C59505D833E4 /* CleDuVerrouSecureEnclave.swift */; };
+		A879D443FBF83AF4102A4493 /* Fitramobile.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = B815B761E0868AA21EFEF4C4 /* Fitramobile.xcframework */; };
+		A9192CE4F6A73012500CD2C3 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = E31BD9D3623E4263CEBBF9F5 /* PrivacyInfo.xcprivacy */; };
+		ABCB46DEB7862CF15EA54457 /* LicencesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9200CE66B6465800134A5390 /* LicencesView.swift */; };
+		AF55F038E52C5EAAA317B382 /* LICENSE in Resources */ = {isa = PBXBuildFile; fileRef = 91BEFCE7E1F34B58A79B12CB /* LICENSE */; };
+		B113489520AEF90A8D15C948 /* RelieView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FE7203C1274B36C3518C22BE /* RelieView.swift */; };
+		B5C9EB57F8E3774C420BD371 /* Textes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 982359B1BA72785A78F2743A /* Textes.swift */; };
+		BC8289B58FE8A964D7DBD017 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = E0275282BB6E29C8899D87B9 /* PrivacyInfo.xcprivacy */; };
+		BF0806E56EC11CDD0280F505 /* VerrouBiometrique.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3406767C03B4477875B4B4E0 /* VerrouBiometrique.swift */; };
+		C1D9C717D52D3F1BD765F03C /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 94A68379F08F44FCC5812223 /* Localizable.xcstrings */; };
+		D26E0EEFA26A92BDAE374AC0 /* ConnexionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CFE3B3CBB13B3A30916C537B /* ConnexionView.swift */; };
+		D6AB92818724C0DE0696EBAD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 71CB2859597C44E12D5535EE /* Assets.xcassets */; };
+		DB96DF26C9B664BABA356552 /* SuppressionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C92935F4BFA0FAF94EE4C5D6 /* SuppressionView.swift */; };
+		E38021BCBBCD825CE7D8CDF4 /* FitraComplications.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07E010496DE3FA643B32EA0E /* FitraComplications.swift */; };
+		E4A97847D7F7EAEC51EBDE43 /* CharteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6B572C1C32BD16C247E793B5 /* CharteView.swift */; };
+		E8C0A648A156C30E29AD160C /* ConnexionMontreView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3FFF532758E1D9ADB4EC1D3 /* ConnexionMontreView.swift */; };
+		E949E08A4ADA98ED0FFC8DBC /* PontFitramobile.swift in Sources */ = {isa = PBXBuildFile; fileRef = B093B768BF5FA79A8A80D41C /* PontFitramobile.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6BA86EDFFDEEA3EF4C295704 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5299510F9BE8F860405322D1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = E1B91FB167761C5DF8E6CE33;
+			remoteInfo = FitraWatch;
+		};
+		7BE44D5D6CD0F5BE746603FC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 5299510F9BE8F860405322D1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 26A6C3B1216CC3C0E62DBBBD;
+			remoteInfo = FitraWatchComplications;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		7D039CC4F48549AACEA1289C /* Embed Watch Content */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "$(CONTENTS_FOLDER_PATH)/Watch";
+			dstSubfolderSpec = 16;
+			files = (
+				8B087B1C12B326F4B6757559 /* FitraWatch.app in Embed Watch Content */,
+			);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8DED2471587AEBD4A1CB70ED /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				17B2CB172BF81F383D13A792 /* FitraWatchComplications.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		05C89D1ED7B76E2E811C4560 /* ar */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		07E010496DE3FA643B32EA0E /* FitraComplications.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FitraComplications.swift; sourceTree = "<group>"; };
+		089BABF45CD6549F49EBE201 /* ArgumentsEssai.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ArgumentsEssai.swift; sourceTree = "<group>"; };
+		093567E4EBA45007ED466767 /* iPhone-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "iPhone-Info.plist"; sourceTree = "<group>"; };
+		2A0921E80A37E43C663F00B0 /* BienvenueView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = BienvenueView.swift; sourceTree = "<group>"; };
+		2D0AE405B70CB6F26941CF7E /* VoixEnLigneView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VoixEnLigneView.swift; sourceTree = "<group>"; };
+		2E22A544147766AB073F7038 /* LecteurPcmApple.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LecteurPcmApple.swift; sourceTree = "<group>"; };
+		2F2118643ADC3413C65D0DF3 /* MenuEtCache.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MenuEtCache.swift; sourceTree = "<group>"; };
+		303393A1AB3409394839A3D0 /* DeliaisonView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DeliaisonView.swift; sourceTree = "<group>"; };
+		3406767C03B4477875B4B4E0 /* VerrouBiometrique.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VerrouBiometrique.swift; sourceTree = "<group>"; };
+		37B71305A04811E9E7BFB4C2 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		3A277C5BE3B0AA9EB59B5AA6 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		480BDB3A82CFB9DD282FB1AC /* Developpeur.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = Developpeur.xcconfig; sourceTree = "<group>"; };
+		5C7044DC71C7281A9C32AC3F /* CoquilleView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CoquilleView.swift; sourceTree = "<group>"; };
+		60AF6586A4F5C5AD3AAD02BA /* EssaiPieces.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EssaiPieces.swift; sourceTree = "<group>"; };
+		69DF3D91DC2F9E5CED3B5658 /* ServiceVoixEnLigne.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ServiceVoixEnLigne.swift; sourceTree = "<group>"; };
+		6B572C1C32BD16C247E793B5 /* CharteView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CharteView.swift; sourceTree = "<group>"; };
+		6F697C9C41B173CFC1D6023E /* Montre-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Montre-Info.plist"; sourceTree = "<group>"; };
+		71CB2859597C44E12D5535EE /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		731F8356BA497143360EC0E1 /* DeliaisonMontreView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = DeliaisonMontreView.swift; sourceTree = "<group>"; };
+		789FA0C4AFCFD0A1BC56D3FC /* LecteurQRView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LecteurQRView.swift; sourceTree = "<group>"; };
+		7AE28966E68088C5D9B6D8FF /* SourcesLicencesBundle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SourcesLicencesBundle.swift; sourceTree = "<group>"; };
+		7D20820E74E44F1FE4CB6D27 /* ConversationViaIPhoneView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConversationViaIPhoneView.swift; sourceTree = "<group>"; };
+		827D197B283F3FD53573199D /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		834FE889E817611C0066A2C0 /* ConversationMontreView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConversationMontreView.swift; sourceTree = "<group>"; };
+		8711D294B5AB05952A5E80EF /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/WatchOS.platform/Developer/SDKs/WatchOS11.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		8725515F480F328EE4DD376E /* FitraWatch.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FitraWatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8A34466AF0CBEF0BBA3ABE6A /* FitraApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FitraApp.swift; sourceTree = "<group>"; };
+		8E3BC5B2B69D9B188AACEAFB /* en */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		90C12C9BB8EB20C1CBDA32E1 /* Fournisseurs.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Fournisseurs.swift; sourceTree = "<group>"; };
+		91BEFCE7E1F34B58A79B12CB /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; name = LICENSE; path = ../LICENSE; sourceTree = "<group>"; };
+		9200CE66B6465800134A5390 /* LicencesView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = LicencesView.swift; sourceTree = "<group>"; };
+		94A68379F08F44FCC5812223 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		982359B1BA72785A78F2743A /* Textes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Textes.swift; sourceTree = "<group>"; };
+		988ABF64B5C1EEE5A5E765EF /* Fitra.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Fitra.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		A24162F64AF8A8DAD54EDD1A /* VerrouCockpitView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = VerrouCockpitView.swift; sourceTree = "<group>"; };
+		A913548ACB02F664571BF1A4 /* EssaiCoquille.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EssaiCoquille.swift; sourceTree = "<group>"; };
+		AF04D5217350DCE895C8A1C4 /* PasserelleWatchConnectivity.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PasserelleWatchConnectivity.swift; sourceTree = "<group>"; };
+		B093B768BF5FA79A8A80D41C /* PontFitramobile.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PontFitramobile.swift; sourceTree = "<group>"; };
+		B3FFF532758E1D9ADB4EC1D3 /* ConnexionMontreView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConnexionMontreView.swift; sourceTree = "<group>"; };
+		B815B761E0868AA21EFEF4C4 /* Fitramobile.xcframework */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = wrapper.xcframework; path = Fitramobile.xcframework; sourceTree = "<group>"; };
+		B8A2204D411018B6D3B62474 /* MenuDesVoixView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MenuDesVoixView.swift; sourceTree = "<group>"; };
+		B9192FA8E117B983A2F8B074 /* PersonneView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = PersonneView.swift; sourceTree = "<group>"; };
+		C6C3FE2B8AF5DA7E90B9896F /* EssaiCaptures.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = EssaiCaptures.swift; sourceTree = "<group>"; };
+		C92935F4BFA0FAF94EE4C5D6 /* SuppressionView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SuppressionView.swift; sourceTree = "<group>"; };
+		CC09AFC70AAAEA4D80AC0814 /* CleEtAccord.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CleEtAccord.swift; sourceTree = "<group>"; };
+		CF728F8ACC334A27635A7668 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		CFE3B3CBB13B3A30916C537B /* ConnexionView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConnexionView.swift; sourceTree = "<group>"; };
+		D4D6B6208DA28410D03CE686 /* IntroView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = IntroView.swift; sourceTree = "<group>"; };
+		DA8F9EBD8B80919F5C0DE44D /* licences-tierces-fitramobile-1.0.4.txt */ = {isa = PBXFileReference; includeInIndex = 1; path = "licences-tierces-fitramobile-1.0.4.txt"; sourceTree = "<group>"; };
+		DDB74236F1743EACE736D5F7 /* FitraWatchApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = FitraWatchApp.swift; sourceTree = "<group>"; };
+		E0275282BB6E29C8899D87B9 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		E071CC301E92624E7B370BEE /* JoindreView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = JoindreView.swift; sourceTree = "<group>"; };
+		E31BD9D3623E4263CEBBF9F5 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		EA10D4B69CCB15291EC9FF0A /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		EA31F10720FF607E6D092087 /* Services.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Services.swift; sourceTree = "<group>"; };
+		F21B82C30820051830651FDB /* fr */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.strings; name = fr; path = fr.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		F3ED0CA2F87A361EF108E51C /* RequetesEtListes.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RequetesEtListes.swift; sourceTree = "<group>"; };
+		F41AABF1D6A495BDAE11460D /* intro-coeur.m4a */ = {isa = PBXFileReference; includeInIndex = 1; path = "intro-coeur.m4a"; sourceTree = "<group>"; };
+		F420A4809203C59505D833E4 /* CleDuVerrouSecureEnclave.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CleDuVerrouSecureEnclave.swift; sourceTree = "<group>"; };
+		FA7A037608C550291B2167C8 /* ConversationView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = ConversationView.swift; sourceTree = "<group>"; };
+		FAAB03326DE813313A954EE2 /* TextesVoix.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = TextesVoix.swift; sourceTree = "<group>"; };
+		FACB5E028DC51E7FEC0D3056 /* FitraWatchComplications.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = FitraWatchComplications.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		FE7203C1274B36C3518C22BE /* RelieView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = RelieView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		01692922C80946504D41C6FA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1E7C12CF145945C79E29349E /* Foundation.framework in Frameworks */,
+				A879D443FBF83AF4102A4493 /* Fitramobile.xcframework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4F6B7176AB119BC8A59E7132 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7CA6C21AF0A1CA08D5D3A26D /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C79A790F7C00D0F43C92DB98 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2ADBC2D98439FBB414DB818B /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		03ED42A352F0306FDB09C4B3 /* Fitramobile */ = {
+			isa = PBXGroup;
+			children = (
+				B815B761E0868AA21EFEF4C4 /* Fitramobile.xcframework */,
+			);
+			name = Fitramobile;
+			path = Frameworks;
+			sourceTree = "<group>";
+		};
+		0A0F52688A880E02000EB874 /* Developpeur */ = {
+			isa = PBXGroup;
+			children = (
+				480BDB3A82CFB9DD282FB1AC /* Developpeur.xcconfig */,
+				093567E4EBA45007ED466767 /* iPhone-Info.plist */,
+				6F697C9C41B173CFC1D6023E /* Montre-Info.plist */,
+			);
+			name = Developpeur;
+			path = Developpeur;
+			sourceTree = "<group>";
+		};
+		177DB89F21DA1F616BE67F16 /* Charte */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Charte;
+			path = Charte;
+			sourceTree = "<group>";
+		};
+		3019F460748E2BDD61AB8726 /* FitraVoixEnLigne */ = {
+			isa = PBXGroup;
+			children = (
+				CC09AFC70AAAEA4D80AC0814 /* CleEtAccord.swift */,
+				90C12C9BB8EB20C1CBDA32E1 /* Fournisseurs.swift */,
+				2F2118643ADC3413C65D0DF3 /* MenuEtCache.swift */,
+				F3ED0CA2F87A361EF108E51C /* RequetesEtListes.swift */,
+				69DF3D91DC2F9E5CED3B5658 /* ServiceVoixEnLigne.swift */,
+				FAAB03326DE813313A954EE2 /* TextesVoix.swift */,
+			);
+			name = FitraVoixEnLigne;
+			path = FitraVoixEnLigne;
+			sourceTree = "<group>";
+		};
+		321676947FE98B81F1162F25 /* FitraCore */ = {
+			isa = PBXGroup;
+			children = (
+				832E711E2E5BDAA277D5D1C0 /* Sources */,
+			);
+			name = FitraCore;
+			path = FitraCore;
+			sourceTree = "<group>";
+		};
+		3F5B4818791FBB2EBD6EE757 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				CA312741CFF2BAF3C9CF2E40 /* iOS */,
+				CC7270B22EC9451A785459D4 /* watchOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		555A86BE16BB0B2BF816EC1B /* Watch */ = {
+			isa = PBXGroup;
+			children = (
+				DDB74236F1743EACE736D5F7 /* FitraWatchApp.swift */,
+				EA10D4B69CCB15291EC9FF0A /* Info.plist */,
+				E0275282BB6E29C8899D87B9 /* PrivacyInfo.xcprivacy */,
+				37B71305A04811E9E7BFB4C2 /* Assets.xcassets */,
+				B3FFF532758E1D9ADB4EC1D3 /* ConnexionMontreView.swift */,
+				834FE889E817611C0066A2C0 /* ConversationMontreView.swift */,
+				AE813D97B87961B16198D42E /* Complications */,
+				731F8356BA497143360EC0E1 /* DeliaisonMontreView.swift */,
+				7D20820E74E44F1FE4CB6D27 /* ConversationViaIPhoneView.swift */,
+			);
+			name = Watch;
+			path = Watch;
+			sourceTree = "<group>";
+		};
+		832E711E2E5BDAA277D5D1C0 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				3019F460748E2BDD61AB8726 /* FitraVoixEnLigne */,
+			);
+			name = Sources;
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		84FFEA9538B80AAE47AB2F85 /* Licences */ = {
+			isa = PBXGroup;
+			children = (
+				DA8F9EBD8B80919F5C0DE44D /* licences-tierces-fitramobile-1.0.4.txt */,
+			);
+			name = Licences;
+			path = Licences;
+			sourceTree = "<group>";
+		};
+		A41C8F30E07FF099AD13259E /* Voix */ = {
+			isa = PBXGroup;
+			children = (
+				2E22A544147766AB073F7038 /* LecteurPcmApple.swift */,
+				2D0AE405B70CB6F26941CF7E /* VoixEnLigneView.swift */,
+				B8A2204D411018B6D3B62474 /* MenuDesVoixView.swift */,
+			);
+			name = Voix;
+			path = Voix;
+			sourceTree = "<group>";
+		};
+		AE813D97B87961B16198D42E /* Complications */ = {
+			isa = PBXGroup;
+			children = (
+				3A277C5BE3B0AA9EB59B5AA6 /* Info.plist */,
+				07E010496DE3FA643B32EA0E /* FitraComplications.swift */,
+			);
+			name = Complications;
+			path = Complications;
+			sourceTree = "<group>";
+		};
+		CA312741CFF2BAF3C9CF2E40 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				CF728F8ACC334A27635A7668 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		CC7270B22EC9451A785459D4 /* watchOS */ = {
+			isa = PBXGroup;
+			children = (
+				8711D294B5AB05952A5E80EF /* Foundation.framework */,
+			);
+			name = watchOS;
+			sourceTree = "<group>";
+		};
+		D02BD86AA962481AC48BDC12 /* .. */ = {
+			isa = PBXGroup;
+			children = (
+				321676947FE98B81F1162F25 /* FitraCore */,
+			);
+			name = ..;
+			path = ..;
+			sourceTree = "<group>";
+		};
+		E77697629FEBAFD7666E7299 /* iPhone */ = {
+			isa = PBXGroup;
+			children = (
+				8A34466AF0CBEF0BBA3ABE6A /* FitraApp.swift */,
+				2A0921E80A37E43C663F00B0 /* BienvenueView.swift */,
+				827D197B283F3FD53573199D /* Info.plist */,
+				E31BD9D3623E4263CEBBF9F5 /* PrivacyInfo.xcprivacy */,
+				71CB2859597C44E12D5535EE /* Assets.xcassets */,
+				CFE3B3CBB13B3A30916C537B /* ConnexionView.swift */,
+				C92935F4BFA0FAF94EE4C5D6 /* SuppressionView.swift */,
+				3406767C03B4477875B4B4E0 /* VerrouBiometrique.swift */,
+				FE7203C1274B36C3518C22BE /* RelieView.swift */,
+				6B572C1C32BD16C247E793B5 /* CharteView.swift */,
+				FA7A037608C550291B2167C8 /* ConversationView.swift */,
+				303393A1AB3409394839A3D0 /* DeliaisonView.swift */,
+				B9192FA8E117B983A2F8B074 /* PersonneView.swift */,
+				789FA0C4AFCFD0A1BC56D3FC /* LecteurQRView.swift */,
+				B093B768BF5FA79A8A80D41C /* PontFitramobile.swift */,
+				E071CC301E92624E7B370BEE /* JoindreView.swift */,
+				60AF6586A4F5C5AD3AAD02BA /* EssaiPieces.swift */,
+				D4D6B6208DA28410D03CE686 /* IntroView.swift */,
+				F41AABF1D6A495BDAE11460D /* intro-coeur.m4a */,
+				1B126AF25BE914786E520270 /* InfoPlist.strings */,
+				C6C3FE2B8AF5DA7E90B9896F /* EssaiCaptures.swift */,
+				5C7044DC71C7281A9C32AC3F /* CoquilleView.swift */,
+				A913548ACB02F664571BF1A4 /* EssaiCoquille.swift */,
+				9200CE66B6465800134A5390 /* LicencesView.swift */,
+				7AE28966E68088C5D9B6D8FF /* SourcesLicencesBundle.swift */,
+				A41C8F30E07FF099AD13259E /* Voix */,
+				F420A4809203C59505D833E4 /* CleDuVerrouSecureEnclave.swift */,
+				A24162F64AF8A8DAD54EDD1A /* VerrouCockpitView.swift */,
+			);
+			name = iPhone;
+			path = iPhone;
+			sourceTree = "<group>";
+		};
+		EDCB353EE5C9CA724445A10D /* App */ = {
+			isa = PBXGroup;
+			children = (
+				F19E0B110A63D5822E5A98A2 /* Partage */,
+				E77697629FEBAFD7666E7299 /* iPhone */,
+				555A86BE16BB0B2BF816EC1B /* Watch */,
+				177DB89F21DA1F616BE67F16 /* Charte */,
+				84FFEA9538B80AAE47AB2F85 /* Licences */,
+				D02BD86AA962481AC48BDC12 /* .. */,
+			);
+			name = App;
+			path = App;
+			sourceTree = "<group>";
+		};
+		F19E0B110A63D5822E5A98A2 /* Partage */ = {
+			isa = PBXGroup;
+			children = (
+				982359B1BA72785A78F2743A /* Textes.swift */,
+				089BABF45CD6549F49EBE201 /* ArgumentsEssai.swift */,
+				EA31F10720FF607E6D092087 /* Services.swift */,
+				AF04D5217350DCE895C8A1C4 /* PasserelleWatchConnectivity.swift */,
+				94A68379F08F44FCC5812223 /* Localizable.xcstrings */,
+			);
+			name = Partage;
+			path = Partage;
+			sourceTree = "<group>";
+		};
+		F21E44679BF6719AB8BB86BC = {
+			isa = PBXGroup;
+			children = (
+				FB9446831DC56908E4D78328 /* Products */,
+				3F5B4818791FBB2EBD6EE757 /* Frameworks */,
+				EDCB353EE5C9CA724445A10D /* App */,
+				03ED42A352F0306FDB09C4B3 /* Fitramobile */,
+				0A0F52688A880E02000EB874 /* Developpeur */,
+				91BEFCE7E1F34B58A79B12CB /* LICENSE */,
+			);
+			sourceTree = "<group>";
+		};
+		FB9446831DC56908E4D78328 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				988ABF64B5C1EEE5A5E765EF /* Fitra.app */,
+				8725515F480F328EE4DD376E /* FitraWatch.app */,
+				FACB5E028DC51E7FEC0D3056 /* FitraWatchComplications.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		26A6C3B1216CC3C0E62DBBBD /* FitraWatchComplications */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2CD4CF916B34621F916AAE82 /* Build configuration list for PBXNativeTarget "FitraWatchComplications" */;
+			buildPhases = (
+				23F01AF5E2268FFBF48F356B /* Sources */,
+				4F6B7176AB119BC8A59E7132 /* Frameworks */,
+				E235AD14A87DFF208AF889FF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FitraWatchComplications;
+			packageProductDependencies = (
+				326740501969B91787DBC2EA /* FitraCore */,
+			);
+			productName = FitraWatchComplications;
+			productReference = FACB5E028DC51E7FEC0D3056 /* FitraWatchComplications.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E1B91FB167761C5DF8E6CE33 /* FitraWatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0A555E210116BC87549A9349 /* Build configuration list for PBXNativeTarget "FitraWatch" */;
+			buildPhases = (
+				2995C759924E740A5E470ABE /* Sources */,
+				C79A790F7C00D0F43C92DB98 /* Frameworks */,
+				D8F158E5EF43AC69BD97D730 /* Resources */,
+				8DED2471587AEBD4A1CB70ED /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				47B41CB2EE51DF7C45E9B18D /* PBXTargetDependency */,
+			);
+			name = FitraWatch;
+			packageProductDependencies = (
+				8F7503E7FFB042E7AE635D34 /* FitraCore */,
+			);
+			productName = FitraWatch;
+			productReference = 8725515F480F328EE4DD376E /* FitraWatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+		FFB93E8DA06120FCD6DDEBC6 /* Fitra */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D4C40855A2D2EF93FE5640A1 /* Build configuration list for PBXNativeTarget "Fitra" */;
+			buildPhases = (
+				C000EB1180C973C2F0B4EC9D /* Sources */,
+				01692922C80946504D41C6FA /* Frameworks */,
+				9C8279869EC7CED1CF86D520 /* Resources */,
+				7D039CC4F48549AACEA1289C /* Embed Watch Content */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				343ECC583F052621B6D6DF31 /* PBXTargetDependency */,
+			);
+			name = Fitra;
+			packageProductDependencies = (
+				AF3A5320C7E9F2BFBDF17C3E /* FitraCore */,
+			);
+			productName = Fitra;
+			productReference = 988ABF64B5C1EEE5A5E765EF /* Fitra.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		5299510F9BE8F860405322D1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = 7FCF72588EB3514C93AB3BF5 /* Build configuration list for PBXProject "Fitra" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				fr,
+				ar,
+			);
+			mainGroup = F21E44679BF6719AB8BB86BC;
+			minimizedProjectReferenceProxies = 0;
+			packageReferences = (
+				97011F09869E8626B892B528 /* XCLocalSwiftPackageReference "FitraCore" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = FB9446831DC56908E4D78328 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FFB93E8DA06120FCD6DDEBC6 /* Fitra */,
+				E1B91FB167761C5DF8E6CE33 /* FitraWatch */,
+				26A6C3B1216CC3C0E62DBBBD /* FitraWatchComplications */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9C8279869EC7CED1CF86D520 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A9192CE4F6A73012500CD2C3 /* PrivacyInfo.xcprivacy in Resources */,
+				D6AB92818724C0DE0696EBAD /* Assets.xcassets in Resources */,
+				5FC7332737352CD3FC8AF7BD /* intro-coeur.m4a in Resources */,
+				72BC2EC176FC5C9B3C63603D /* InfoPlist.strings in Resources */,
+				5CEC65A150CF8A9F0BCCEE13 /* Localizable.xcstrings in Resources */,
+				86AC0EB74BAACCD3E540322C /* licences-tierces-fitramobile-1.0.4.txt in Resources */,
+				AF55F038E52C5EAAA317B382 /* LICENSE in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D8F158E5EF43AC69BD97D730 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				BC8289B58FE8A964D7DBD017 /* PrivacyInfo.xcprivacy in Resources */,
+				4A973CD96453B194D39AB01A /* Assets.xcassets in Resources */,
+				C1D9C717D52D3F1BD765F03C /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E235AD14A87DFF208AF889FF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0449F155305064F79A3C5893 /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		23F01AF5E2268FFBF48F356B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E38021BCBBCD825CE7D8CDF4 /* FitraComplications.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		2995C759924E740A5E470ABE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7A19A925C7CE189B67E26AC9 /* Textes.swift in Sources */,
+				821BC3CA55D259B9D35AC733 /* FitraWatchApp.swift in Sources */,
+				6DD30CEB44C892585BE65713 /* ArgumentsEssai.swift in Sources */,
+				7FA0B0D0BA3C33BBDC7881B6 /* Services.swift in Sources */,
+				E8C0A648A156C30E29AD160C /* ConnexionMontreView.swift in Sources */,
+				97068AC1A7F6AAE50F0AE081 /* ConversationMontreView.swift in Sources */,
+				050F261A6995D2670643ECC9 /* DeliaisonMontreView.swift in Sources */,
+				81CA4FF1AA4BBD98C942FAE4 /* PasserelleWatchConnectivity.swift in Sources */,
+				6D7D3DB677B1847CE8C58D70 /* ConversationViaIPhoneView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C000EB1180C973C2F0B4EC9D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B5C9EB57F8E3774C420BD371 /* Textes.swift in Sources */,
+				4EA81FF49716F3FFB7289B19 /* FitraApp.swift in Sources */,
+				91920CD72EBC0EBE1F297C9E /* BienvenueView.swift in Sources */,
+				7AA7DC8B911174B3C9C5F0A3 /* ArgumentsEssai.swift in Sources */,
+				D26E0EEFA26A92BDAE374AC0 /* ConnexionView.swift in Sources */,
+				DB96DF26C9B664BABA356552 /* SuppressionView.swift in Sources */,
+				BF0806E56EC11CDD0280F505 /* VerrouBiometrique.swift in Sources */,
+				B113489520AEF90A8D15C948 /* RelieView.swift in Sources */,
+				E4A97847D7F7EAEC51EBDE43 /* CharteView.swift in Sources */,
+				1A81B76FFA0D47420885DF53 /* ConversationView.swift in Sources */,
+				15744FF7227506FC118915F7 /* Services.swift in Sources */,
+				0E56EA89794D81D6693F1C58 /* DeliaisonView.swift in Sources */,
+				403DF16CEAE7CD94B808CC30 /* PersonneView.swift in Sources */,
+				82DB675C65F3C6BDBB386D6A /* LecteurQRView.swift in Sources */,
+				E949E08A4ADA98ED0FFC8DBC /* PontFitramobile.swift in Sources */,
+				4F107D4A3BA6A93B5C99CF6F /* PasserelleWatchConnectivity.swift in Sources */,
+				6E6EB5EBD1BAAC01DA62A09D /* JoindreView.swift in Sources */,
+				7FEE179CB8F9AB27D5306C6E /* EssaiPieces.swift in Sources */,
+				51E48028FD9FE5A8F3F14AFF /* IntroView.swift in Sources */,
+				675AD721BE0C98FBD001D682 /* EssaiCaptures.swift in Sources */,
+				3D88C024916D5A0EDEFA1973 /* CoquilleView.swift in Sources */,
+				0186A2BE5234F8857EA37CD6 /* EssaiCoquille.swift in Sources */,
+				ABCB46DEB7862CF15EA54457 /* LicencesView.swift in Sources */,
+				58F67BA1B652A0A5580D0A57 /* SourcesLicencesBundle.swift in Sources */,
+				73307EA0F9BC54F86C819647 /* LecteurPcmApple.swift in Sources */,
+				8F35F365F0C8130371D2DCC0 /* VoixEnLigneView.swift in Sources */,
+				52588C6134B6CA4A109F627E /* MenuDesVoixView.swift in Sources */,
+				059A0E1A159CB883039E30A3 /* CleEtAccord.swift in Sources */,
+				9CB12776C9A14930B4EFF6FB /* Fournisseurs.swift in Sources */,
+				5E7F1AEAF693EF763C4A75F4 /* MenuEtCache.swift in Sources */,
+				1B60157F4CEAAEE3E97D4A1D /* RequetesEtListes.swift in Sources */,
+				398A3A841C5211748D813783 /* ServiceVoixEnLigne.swift in Sources */,
+				6CEAFEDE13FF52CD12824117 /* TextesVoix.swift in Sources */,
+				A0A5CC7B3193172F0EFB8D46 /* CleDuVerrouSecureEnclave.swift in Sources */,
+				0D46939FE2EF8C9859422846 /* VerrouCockpitView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		343ECC583F052621B6D6DF31 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = FitraWatch;
+			target = E1B91FB167761C5DF8E6CE33 /* FitraWatch */;
+			targetProxy = 6BA86EDFFDEEA3EF4C295704 /* PBXContainerItemProxy */;
+		};
+		47B41CB2EE51DF7C45E9B18D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = FitraWatchComplications;
+			target = 26A6C3B1216CC3C0E62DBBBD /* FitraWatchComplications */;
+			targetProxy = 7BE44D5D6CD0F5BE746603FC /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		1B126AF25BE914786E520270 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				F21B82C30820051830651FDB /* fr */,
+				8E3BC5B2B69D9B188AACEAFB /* en */,
+				05C89D1ED7B76E2E811C4560 /* ar */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		1C22EDDFBE2A5B9F35E03EF8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Watch/Info.plist;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = life.fitra.app.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		305A2FBBDB5D5A903EE0A1F8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Watch/Complications/Info.plist;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = life.fitra.app.watchkitapp.complications;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		4AC96847ABB7CEB6400AF7C3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/iPhone/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = life.fitra.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		5F0ABE663FD80A59CF5B8C2B /* Developpeur */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Developpeur;
+		};
+		AFA292F4D189C85EC4FC97AA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		B778251435583B4DA8969F18 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/iPhone/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = life.fitra.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		B7ABD480D5320FE40D9F1979 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Watch/Info.plist;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = life.fitra.app.watchkitapp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Debug;
+		};
+		C34703B9DC291F03A4BD92F9 /* Developpeur */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 480BDB3A82CFB9DD282FB1AC /* Developpeur.xcconfig */;
+			buildSettings = {
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Watch/Complications/Info.plist;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FITRA_ID_COMPLICATIONS)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Developpeur;
+		};
+		D17C3D409ADFB3CC2814D0AD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		D7DCE71B6D32C5A8C6E1C581 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 2;
+				DEVELOPMENT_TEAM = "";
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Watch/Complications/Info.plist;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = life.fitra.app.watchkitapp.complications;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Release;
+		};
+		DF89EB4B1178EE009B685480 /* Developpeur */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 480BDB3A82CFB9DD282FB1AC /* Developpeur.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CURRENT_PROJECT_VERSION = 2;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = x86_64;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Developpeur/iPhone-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FITRA_ID_IPHONE)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 1;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Developpeur;
+		};
+		FA03591A34F80BDD89F08B29 /* Developpeur */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 480BDB3A82CFB9DD282FB1AC /* Developpeur.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CURRENT_PROJECT_VERSION = 2;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Developpeur/Montre-Info.plist";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(FITRA_ID_MONTRE)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = watchos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = 4;
+				VALIDATE_PRODUCT = YES;
+				WATCHOS_DEPLOYMENT_TARGET = 10.0;
+			};
+			name = Developpeur;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		0A555E210116BC87549A9349 /* Build configuration list for PBXNativeTarget "FitraWatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1C22EDDFBE2A5B9F35E03EF8 /* Release */,
+				B7ABD480D5320FE40D9F1979 /* Debug */,
+				FA03591A34F80BDD89F08B29 /* Developpeur */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2CD4CF916B34621F916AAE82 /* Build configuration list for PBXNativeTarget "FitraWatchComplications" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D7DCE71B6D32C5A8C6E1C581 /* Release */,
+				305A2FBBDB5D5A903EE0A1F8 /* Debug */,
+				C34703B9DC291F03A4BD92F9 /* Developpeur */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		7FCF72588EB3514C93AB3BF5 /* Build configuration list for PBXProject "Fitra" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D17C3D409ADFB3CC2814D0AD /* Debug */,
+				AFA292F4D189C85EC4FC97AA /* Release */,
+				5F0ABE663FD80A59CF5B8C2B /* Developpeur */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D4C40855A2D2EF93FE5640A1 /* Build configuration list for PBXNativeTarget "Fitra" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4AC96847ABB7CEB6400AF7C3 /* Release */,
+				B778251435583B4DA8969F18 /* Debug */,
+				DF89EB4B1178EE009B685480 /* Developpeur */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		97011F09869E8626B892B528 /* XCLocalSwiftPackageReference "FitraCore" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = FitraCore;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		326740501969B91787DBC2EA /* FitraCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FitraCore;
+		};
+		8F7503E7FFB042E7AE635D34 /* FitraCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FitraCore;
+		};
+		AF3A5320C7E9F2BFBDF17C3E /* FitraCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = FitraCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 5299510F9BE8F860405322D1 /* Project object */;
+}

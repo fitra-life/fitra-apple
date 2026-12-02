@@ -1,0 +1,14 @@
+// MODÈLE de Local.xcconfig (la variante Développeur). Ne le copie pas à la main : lance
+//     ios/scripts/configurer.sh --equipe <ton Team ID> --prefixe <ton préfixe>
+// Il écrit ios/Developpeur/Local.xcconfig (NON versionné : il porte TON équipe) à partir de ce modèle.
+//
+// DEVELOPMENT_TEAM : ton Team ID, 10 caractères (lettres majuscules et chiffres). Xcode > Settings > Accounts, ou
+//     ios/scripts/configurer.sh --equipes   (il les lit dans tes certificats « Apple Development »).
+// FITRA_PREFIXE_ID : l'identifiant de TON appli iPhone, à l'envers d'un nom de domaine (com.exemple.fitra). Jamais life.fitra… : il est à nous.
+//     La montre en dérive : <préfixe>.watchkitapp, puis <préfixe>.watchkitapp.complications.
+// FITRA_APP_GROUP : ton App Group (group.<préfixe> par défaut).
+// FITRA_GROUPE_TROUSSEAU : ton groupe de trousseau (<préfixe>.partage par défaut ; Xcode y ajoute le préfixe de ton équipe).
+DEVELOPMENT_TEAM = @EQUIPE@
+FITRA_PREFIXE_ID = @PREFIXE@
+FITRA_APP_GROUP = @APP_GROUP@
+FITRA_GROUPE_TROUSSEAU = @TROUSSEAU@

@@ -1,0 +1,4 @@
+/* Les phrases des autorisations, en arabe (traduites, À FAIRE VALIDER par le propriétaire). Écrit par ios/outils/textes/generer_ios.py depuis textes/chaines-ar.json. */
+"NSCameraUsageDescription" = "يستعمل Fitra الكاميرا لقراءة رمز الربط الظاهر على حاسوبك، ولالتقاط صورة تختار إرسالها في المحادثة. لا يُحفظ شيء في مكتبة صورك.";
+"NSFaceIDUsageDescription" = "يطلب Fitra استعمال Face ID لتأكيد حذف حسابك، ولفتح الصلة بحاسوبك.";
+"NSLocalNetworkUsageDescription" = "يستعمل Fitra شبكتك المحلية للوصول إلى حاسوبك مباشرةً حين يكون على شبكة Wi-Fi نفسها التي عليها هاتفك iPhone، فيجيبك ذكاؤك الاصطناعي أسرع.";

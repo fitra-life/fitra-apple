@@ -1,0 +1,20 @@
+// La variante DÉVELOPPEUR de Fitra Life (spec-coquille-cockpit-mobile.md §1.10) : l'iPhone et l'Apple Watch « complets » (tout ce que le système permet), que chaque
+// développeur compile avec Xcode et SON compte Apple, sans revue d'Apple. C'est la base de la configuration « Developpeur » des trois cibles (Fitra,
+// FitraWatch, FitraWatchComplications). La configuration de l'App Store (Debug et Release) ne lit JAMAIS ce fichier.
+//
+// Ce qui est à TOI (ton équipe, ton préfixe d'identifiant, ton App Group, ton groupe de trousseau) vient de Local.xcconfig, qui n'est PAS versionné :
+//     ios/scripts/configurer.sh --equipe <ton Team ID> --prefixe <ton préfixe, par exemple com.exemple.fitra>
+// Sans lui, la construction s'arrête ici : « could not find included file 'Local.xcconfig' ».
+#include "Local.xcconfig"
+
+// Les modules en plus (ios/HorsV1/Developpeur) ne se compilent QUE sous cette condition.
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEVELOPPEUR
+
+// Les identifiants dérivent de TON préfixe : Apple exige que la montre soit « <identifiant de l'iPhone>.watchkitapp », et ses complications en dessous.
+FITRA_ID_IPHONE = $(FITRA_PREFIXE_ID)
+FITRA_ID_MONTRE = $(FITRA_ID_IPHONE).watchkitapp
+FITRA_ID_COMPLICATIONS = $(FITRA_ID_MONTRE).complications
+
+// La signature : automatique, par Xcode, avec TON compte (gratuit : 7 jours ; payant : 1 an).
+CODE_SIGN_STYLE = Automatic
+CODE_SIGN_IDENTITY = Apple Development

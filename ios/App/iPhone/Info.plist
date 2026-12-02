@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>fr</string>
+	<key>CFBundleDisplayName</key>
+	<string>Fitra Life</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<!-- NON = aucun document de chiffrement à fournir à Apple. Le pont réseau (Fitramobile.xcframework : WireGuard, en Go) n'emploie que des algorithmes STANDARDS ; d'après la table d'Apple, ce cas ne demande que la déclaration française, et seulement pour la France, fermée jusqu'au récépissé de l'ANSSI (questionnaire d'App Store Connect rempli : standard, pas en France). OUI sans ITSEncryptionExportComplianceCode a été refusé (ITMS-90592). À l'ouverture de la France : OUI + le code donné par Apple, ensemble. Test : ReglagesV1Tests. -->
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<!-- Le pont réseau parle à l'ordinateur de la personne par un port local de l'appli (http://127.0.0.1:<port>) : le système l'autorise par NSAllowsLocalNetworking, et RIEN de plus large (jamais NSAllowsArbitraryLoads). -->
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+	<key>NSCameraUsageDescription</key>
+	<string>Fitra utilise l'appareil photo pour lire le code de liaison affiché sur ton ordinateur, et pour prendre une photo que tu choisis d'envoyer dans la conversation. Rien n'est gardé dans ta photothèque.</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>Fitra demande Face ID pour confirmer la suppression de ton compte et pour ouvrir le lien avec ton ordinateur.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Fitra utilise ton réseau local pour joindre directement ton ordinateur quand il est sur le même Wi-Fi que ton iPhone : ton IA te répond plus vite.</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.lifestyle</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<key>UILaunchScreen</key>
+	<dict/>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+</dict>
+</plist>
