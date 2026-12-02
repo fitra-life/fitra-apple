@@ -131,7 +131,7 @@ Si Xcode affiche « Failed to register bundle identifier », ton préfixe est d�
 
 Au premier lancement avec un compte gratuit, l'iPhone peut refuser d'ouvrir l'appli. Va dans **Réglages › Général › VPN et gestion de l'appareil**, touche la ligne **Apple Development** suivie de ton identifiant Apple, puis **Faire confiance**. Fais la même chose sur la montre si elle le demande.
 
-Au premier lancement, Fitra te demande aussi l'accès à l'appareil photo, au micro et au réseau local. Si tu refuses le réseau local, la liaison avec ton ordinateur marche quand même, mais elle passe par des relais, donc plus lentement.
+Fitra te demande l'accès à l'appareil photo seulement au moment où tu t'en sers, par exemple pour scanner un code QR ou prendre une photo. iOS te demande l'accès au réseau local la première fois que Fitra se relie à ton ordinateur. Si tu le refuses, la liaison marche quand même, mais elle passe par des relais, donc plus lentement.
 
 ### 7.4 Installer sur la montre
 

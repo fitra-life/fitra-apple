@@ -131,7 +131,7 @@ If Xcode shows "Failed to register bundle identifier", your prefix is already ta
 
 The first time you launch with a free account, the iPhone may refuse to open the app. Go to **Settings › General › VPN & Device Management**, tap the **Apple Development** line followed by your Apple Account, then **Trust**. Do the same on the watch if it asks.
 
-On first launch, Fitra also asks for access to the camera, the microphone and the local network. If you refuse the local network, the link with your computer still works, but it goes through relays, so it is slower.
+Fitra asks for access to the camera only when you use it, for example to scan a QR code or take a photo. iOS asks for access to the local network the first time Fitra links to your computer. If you refuse, the link still works, but it goes through relays, so it is slower.
 
 ### 7.4 Install on the watch
 
